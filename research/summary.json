@@ -4,8 +4,8 @@
     "researchMods":  140,
     "projects":  {
                      "Progression":  2241,
-                     "ProgressionLESS":  1095,
-                     "Genesis":  517
+                     "ProgressionLESS":  1094,
+                     "Genesis":  516
                  },
     "mods":  {
                  "1880253632":  {
@@ -142,7 +142,7 @@
                                     "name":  "Progression: Arsenal",
                                     "p":  332,
                                     "less":  "ProgressionLESS Arsenal",
-                                    "l":  115
+                                    "l":  114
                                 },
                  "3155781848":  {
                                     "name":  "Vanilla Recycling Expanded",
