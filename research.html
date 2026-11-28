@@ -7,7 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one-screen viewer. Header with view, tab strip, search and mod filter; canvas at in-game coordinates; details sheet over it. */
 :root {
   --bg: #e9ebe6; --canvas: #f3f4f0; --band: #e4e7df; --surface: #ffffff; --line: #c9cdc2;
   --fg: #22261f; --muted: #646b5e; --edge: #b3b8ab; --edge-hi: #2d3328; --accent: #3c6e47; --hit: #d08a1f;
@@ -130,7 +129,7 @@ dd { margin: 0; min-width: 0; word-break: break-word; }
 <meta property="og:description" content="Explore offline research snapshots for Progression, ProgressionLESS, and the published Genesis pack.">
 <meta property="og:url" content="https://cruesoe.github.io/progression-resources/research.html">
 <style>
-/* Progression Resources palette (the catalog's), in place of the viewer's light/dark themes */
+/* Site palette, replacing the viewer's light/dark themes */
 :root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
   --bg: #0e1412; --canvas: #101a17; --band: #15201c; --surface: #15201c; --line: #2d463c;
   --fg: #e8f5ef; --muted: #8aa99a; --edge: #3a5a4d; --edge-hi: #e8f5ef; --accent: #52b788; --hit: #f0a93a;
@@ -181,7 +180,6 @@ document.getElementById('loading').hidden = true;
 document.getElementById('crumb').hidden = !SITE;
 const EDS = ROOT.editions || { Progression: ROOT };
 // Genesis is a separate edition; do not substitute Progression research for it.
-// Once verified Genesis projects are exported into tree.json, the viewer uses them.
 if (!EDS.Genesis) EDS.Genesis = { projects: [], meta: { pending: true } };
 const MODS = ROOT.mods || {};
 const SX = 190, SY = 100, TOP = 36;
@@ -206,7 +204,6 @@ const LEVELS = ['Undefined', 'Animal', 'Neolithic', 'Medieval', 'Industrial', 'S
 const ERA_NAMES = { Undefined: 'No era', Animal: 'Animal' };
 const str = v => typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '';
 let edition, META, TAB_LABELS, ALL, byDef;
-// one edition's projects, normalized once
 function load(ed) {
   const D = EDS[ed]; edition = ed; META = D.meta || {}; TAB_LABELS = D.tabs || {};
   W = +META.card?.width || 140; H = +META.card?.height || 50; COST_W = +META.card?.costColumn || 64;
@@ -235,7 +232,6 @@ const tabName = t => t === 'Main' && mode === 'one' ? 'Combined' : cap(TAB_LABEL
 const source = p => p.k === 'vanilla' ? (p.s === 'Core' ? 'Vanilla' : p.s + ' (DLC)') : p.k === 'fork' ? 'ProgressionLESS ' + p.s : p.s;
 const costText = p => p.c && isFinite(+p.c) ? Math.round(+p.c).toLocaleString('en-US') : p.c;
 
-// ---- state ----
 let mode = 'one', tab = null, sel = null, modFilter = '';
 const $ = id => document.getElementById(id);
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
@@ -252,7 +248,6 @@ function tabsOf() {
   return ts.sort((a, b) => rank(a) - rank(b) || tabName(a).localeCompare(tabName(b)));
 }
 
-// ---- header ----
 const PARAMS = new URLSearchParams(SITE ? location.search : '');
 let booted = false;
 load(EDS[PARAMS.get('ed')] ? PARAMS.get('ed') : EDS[store.get('pt-edition')] ? store.get('pt-edition') : Object.keys(EDS)[0]);
@@ -300,7 +295,6 @@ $('coordGrid').onchange = () => {
 };
 $('mod').onchange = () => { modFilter = $('mod').value; applyFilter(); renderTabs(); syncUrl(); };
 
-// ---- drawing one tab ----
 const world = $('world'), stage = $('stage'), info = $('info');
 const NS = 'http://www.w3.org/2000/svg';
 const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
@@ -320,8 +314,7 @@ function show(t, select_ = null) {
   const minX = Math.min(...onTab.map(X)), minY = Math.min(...onTab.map(Y));
   for (const p of onTab) { p.px = (X(p) - minX) * SX + 20; p.py = (Y(p) - minY) * SY + TOP + 10; }
   WORLD_W = Math.max(...onTab.map(p => p.px)) + W + 20; WORLD_H = Math.max(...onTab.map(p => p.py)) + H + 20;
-  // Derive overlay cell spacing from the actual displayed card centres.
-  // Fractional coordinates can be closer than one whole source-unit step.
+  // Overlay cell spacing comes from the displayed card centers, which can be closer than one source-unit step.
   const gridSpacing = (values, fallback) => {
     const sorted = [...new Set(values.map(v => +v.toFixed(4)))].sort((a, b) => a - b);
     let pitch = Infinity;
@@ -370,7 +363,6 @@ function show(t, select_ = null) {
     const lines = wrap2(cap(p.l || p.d), Math.max(20, right - NAME_X));
     lines.forEach((s, i) => { el('text', { x: NAME_X, y: H / 2 + 4.5 + (lines.length === 2 ? (i ? 7.5 : -7.5) : 0), class: 'lbl' }, n).textContent = s; });
     if (p.levels) {
-      // cost line and pip row centered as one block in the cost column
       const top = (H - COST_LINE - PIP_ROW_GAP - PIP) / 2, pipsW = p.levels * PIP + (p.levels - 1) * PIP_GAP;
       el('text', { x: costX, y: top + COST_LINE / 2 + 4.5, class: 'cost' }, n).textContent = costText(p) || '—';
       for (let i = 0; i < p.levels; i++)
@@ -388,8 +380,7 @@ function applyFilter() {
 }
 
 
-// Research Atlas reference: era + row letters (A, B, ... Z, AA) + column number.
-// Coordinates and cell dimensions use the displayed layout, not raw mod X/Y.
+// Research Atlas reference: era + row letters (A, B, ... Z, AA) + column number, on the displayed layout.
 function rowLetters(index) {
   let name = '';
   for (let n = index + 1; n > 0; n = Math.floor((n - 1) / 26))
@@ -403,8 +394,7 @@ function gridReference(p) {
   const row = Math.max(0, Math.min(g.rows - 1, Math.round((p.py + H / 2 - g.y0 - g.sy / 2) / g.sy)));
   return g.era + ' ' + rowLetters(row) + col;
 }
-// Redraw just the visible part of the grid on pan/zoom. At distant zooms
-// the line and label stride increases to avoid unreadable density.
+// Redraws only the visible part of the grid; the line and label stride grows at distant zooms.
 let gridFrame = null;
 function scheduleGrid() {
   if (!gridEnabled || gridFrame !== null) return;
@@ -439,11 +429,10 @@ function drawGrid() {
       el('line', { x1:x0, y1:y, x2:x1, y2:y, class:'coord-grid-line' }, root);
     }
     const fontSize = 12 / k;
-    // Print A1 / B1 / A2 in cell corners; labels remain ~12 screen pixels.
+    // Prints A1 / B1 / A2 in cell corners at about 12 screen pixels.
     for (let c = Math.ceil(c0 / labelStepX) * labelStepX; c < c1; c += labelStepX) {
       for (let r = Math.ceil(r0 / labelStepY) * labelStepY; r < r1; r += labelStepY) {
         const x = g.x0 + c * g.sx, y = g.y0 + r * g.sy;
-        // Avoid text projected off-screen beyond an edge.
         if (x + 5 / k < x0 || y + 15 / k < y0) continue;
         el('text', { x:x + 5 / k, y:y + 15 / k,
           'font-size':fontSize, class:'coord-grid-label' }, root).textContent = rowLetters(r) + (c + 1);
@@ -452,7 +441,6 @@ function drawGrid() {
   }
 }
 
-// ---- view ----
 let view = { x: 0, y: 0, k: 1 };
 function apply() {
   world.setAttribute('transform', `translate(${view.x},${view.y}) scale(${view.k})`);
@@ -513,7 +501,6 @@ const end = e => {
 };
 stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
 
-// ---- selection ----
 function chain(d, key) { const out = new Set(), todo = [d]; while (todo.length) { const p = byDef.get(todo.pop()); if (!p) continue; for (const q of p[key]) if (!out.has(q)) { out.add(q); todo.push(q); } } return out; }
 function linkBtn(d, from) {
   const p = byDef.get(d);
@@ -586,7 +573,6 @@ function syncUrl() {
 function go(d) { const p = byDef.get(d); if (!p) return; if (T(p) !== tab) show(T(p), d); else { select(d); center(p); } }
 info.addEventListener('click', e => { if (e.target.closest('#close')) return select(null); const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
 
-// ---- search ----
 const q = $('q'), results = $('results');
 q.addEventListener('input', () => {
   const s = q.value.trim().toLowerCase();
