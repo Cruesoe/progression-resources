@@ -114,6 +114,14 @@ button { cursor: pointer; }
 @media (min-width: 900px) {
   #info { left: auto; top: 44px; bottom: 12px; right: 64px; width: 360px; max-height: none; border: 1px solid var(--rule); border-radius: 10px; padding: 16px; }
 }
+#peek { position: absolute; z-index: 5; left: calc(10px + env(safe-area-inset-left, 0px)); right: calc(62px + env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); display: flex; background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--shade); overflow: hidden; max-width: 420px; }
+#peek button { border: 0; background: transparent; }
+#peekOpen { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 10px 4px 10px 12px; text-align: left; font-size: 16px; font-weight: 600; }
+#peekOpen i { flex: none; width: 4px; align-self: stretch; border-radius: 2px; background: var(--c); }
+#peekName { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#peekRef { flex: none; font: 600 13px var(--f-num); color: var(--sel); }
+#peekOpen .more { flex: none; margin-left: auto; font-size: 13px; font-weight: 500; color: var(--accent); }
+#peekClose { flex: none; width: 44px; color: var(--dim); border-left: 1px solid var(--rule) !important; }
 #info .top { display: flex; align-items: flex-start; gap: 8px; }
 #info .top > div { flex: 1; min-width: 0; }
 #info .mod { font-size: 13px; color: var(--dim); }
@@ -166,6 +174,7 @@ button { cursor: pointer; }
   <svg id="svg"><g id="world"><g id="bands"></g><path id="grid" class="grid"></path><g id="eraLines"></g><g id="edges"></g><g id="nodes"></g></g></svg>
   <div class="ruler-x" id="rx"></div><div class="ruler-y" id="ry"></div><div class="corner"></div>
   <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Fit the height"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg></button></div>
+  <div id="peek" hidden><button id="peekOpen" aria-label="Show details"><i></i><span id="peekName"></span><b id="peekRef"></b><span class="more">Details</span></button><button id="peekClose" aria-label="Deselect">✕</button></div>
   <div id="info" hidden></div>
   <div id="loading">Loading…</div>
 </div>
@@ -408,7 +417,7 @@ function home() {
   view.x = RULE_X + PAD; view.y = RULE_Y + PAD; apply();
 }
 function fitHeight() { const { h } = area(); const k = Math.min(1.6, (h - 2 * PAD) / WORLD_H); view.x = RULE_X + PAD + (view.x - RULE_X - PAD) * k / view.k; view.k = k; view.y = RULE_Y + PAD; apply(); }
-function center(p) { if (!p) return; const { w, h } = area(); view.k = Math.max(view.k, 0.8); view.x = RULE_X + w / 2 - (p.px + CARD_W / 2) * view.k; view.y = RULE_Y + Math.min(h / 2, h * (innerWidth < 900 ? .25 : .5)) - (p.py + CARD_H / 2) * view.k; apply(); }
+function center(p) { if (!p) return; const { w, h } = area(); view.k = Math.max(view.k, 0.8); view.x = RULE_X + w / 2 - (p.px + CARD_W / 2) * view.k; view.y = RULE_Y + h * (details && innerWidth < 900 ? .25 : .45) - (p.py + CARD_H / 2) * view.k; apply(); }
 function zoomAt(f, cx, cy) { const k = Math.min(2.5, Math.max(0.08, view.k * f)); view.x = cx - (cx - view.x) * k / view.k; view.y = cy - (cy - view.y) * k / view.k; view.k = k; apply(); }
 stage.addEventListener('wheel', e => {
   if (e.target.closest('#info')) return;
@@ -426,7 +435,7 @@ $('zfit').onclick = fitHeight;
 
 const pts = new Map(); let gesture = null;
 stage.addEventListener('pointerdown', e => {
-  if (e.target.closest('.zoom, #info')) return;
+  if (e.target.closest('.zoom, #info, #peek')) return;
   toggleDrop(null);
   stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
   const n = e.target.closest('.node');
@@ -453,7 +462,7 @@ const end = e => {
   if (!pts.size) { if (!gesture.moved) select(gesture.node); gesture = null; }
 };
 stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
-addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('find').hidden || !$('menu').hidden) toggleDrop(null); else select(null); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('find').hidden || !$('menu').hidden) toggleDrop(null); else if (details && sel) showDetails(false); else select(null); } });
 
 function chain(d, key) { const out = new Set(), todo = [d]; while (todo.length) { const p = byDef.get(todo.pop()); if (!p) continue; for (const q of p[key]) if (!out.has(q)) { out.add(q); todo.push(q); } } return out; }
 const ref = p => p && Number.isInteger(p.row) ? rowName(p.row) + (p.col + 1) : '—';
@@ -476,15 +485,25 @@ function modLink(p) {
   return SITE && m.catalog ? `<a href="catalog.html?q=${encodeURIComponent(m.id)}">${name}</a>`
     : `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${encodeURIComponent(m.id)}" target="_blank" rel="noopener">${name}</a>`;
 }
+let details = false;
+function showDetails(open) {
+  details = open;
+  info.hidden = !sel || !open;
+  $('peek').hidden = !sel || open;
+  if (!info.hidden) info.scrollTop = 0;
+}
 function select(d) {
   sel = d && byDef.get(d) && nodeEls.has(d) ? d : null;
   const p = sel && byDef.get(sel);
   for (const n of nodeEls.values()) n.classList.remove('on', 'sel');
   for (const e of edgeEls) e.e.classList.remove('hi');
   $('svg').classList.toggle('dim', !!p);
-  info.hidden = !p;
+  showDetails(details);
   syncUrl(); drawRulers();
   if (!p) return;
+  $('peekName').textContent = cap(p.l) || p.d;
+  $('peekRef').textContent = ref(p);
+  $('peek').style.setProperty('--c', eraColor(p));
   const up = chain(sel, 'p'), down = chain(sel, 'kids'), on = new Set([sel, ...up, ...down]);
   for (const x of on) nodeEls.get(x)?.classList.add('on');
   nodeEls.get(sel)?.classList.add('sel');
@@ -492,7 +511,7 @@ function select(d) {
   const hub = HUB(p), other = mode === 'one' ? p.ot : p.ct;
   const raised = p.rt && p.tl && p.rt !== p.tl ? ` <small>from ${esc(p.tl)}</small>` : '';
   const pips = p.levels ? ` <span class="pips">${'●'.repeat(p.level)}${'○'.repeat(p.levels - p.level)}</span>` : '';
-  info.innerHTML = `<div class="top"><div><div class="mod">${modLink(p)}</div><h2>${esc(cap(p.l) || p.d)}</h2></div><button id="close" aria-label="Close">✕</button></div>
+  info.innerHTML = `<div class="top"><div><div class="mod">${modLink(p)}</div><h2>${esc(cap(p.l) || p.d)}</h2></div><button id="close" aria-label="Hide details">✕</button></div>
     <div class="facts" style="--c:${eraColor(p)}">
       <span class="fact ref" title="Row and column">${ref(p)}</span>
       <span class="fact"><i></i>${esc(p.rt || 'No era')}${raised}</span>
@@ -516,7 +535,9 @@ function syncUrl() {
   history.replaceState(null, '', u);
 }
 function go(d) { const p = byDef.get(d); if (!p) return; toggleDrop(null); if (T(p) !== tab) show(T(p), d); else { select(d); center(p); } }
-info.addEventListener('click', e => { if (e.target.closest('#close')) return select(null); const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
+$('peekOpen').onclick = () => showDetails(true);
+$('peekClose').onclick = () => select(null);
+info.addEventListener('click', e => { if (e.target.closest('#close')) return showDetails(false); const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
 
 const q = $('q'), results = $('results');
 q.addEventListener('input', () => {
