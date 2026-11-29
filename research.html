@@ -5,212 +5,205 @@
 <title>Progression Research Tree</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 <style>
+/* Graph paper: a full-screen tree on a lettered and numbered grid, with the controls in one slim bar */
 :root {
-  --bg: #e9ebe6; --canvas: #f3f4f0; --band: #e4e7df; --surface: #ffffff; --line: #c9cdc2;
-  --fg: #22261f; --muted: #646b5e; --edge: #b3b8ab; --edge-hi: #2d3328; --accent: #3c6e47; --hit: #d08a1f;
-  --shadow: 0 4px 18px rgba(30,35,25,.18);
-  --e0: #8f8f8f; --e1: #73543d; --e2: #8a1f1f; --e3: #7d7a12; --e4: #2f7a2f; --e5: #1f7a7a; --e6: #2b3f99; --e7: #94529a; --ea: #5e2a63;
-  --f-ui: "Barlow Semi Condensed", "Arial Narrow", system-ui, sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --paper: #e9edf1; --sheet: #f6f8fa; --ink: #18202a; --dim: #5d6a78; --rule: #c6ced7; --grid: #d3dae2;
+  --card: #ffffff; --card-edge: #b9c3ce; --wire: #9aa6b3; --wire-hi: #18202a; --accent: #1f6fd1; --mark: #d7860b;
+  --sel: #1f6fd1; --shade: 0 6px 24px rgba(20, 32, 48, .18);
+  --e0: #7d8590; --e1: #8a6646; --e2: #b04a3c; --e3: #9a8a1c; --e4: #3c8a4a; --e5: #2a8a92; --e6: #4a63c8; --e7: #9b55a6; --ea: #7a3f86;
+  --f-ui: "Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  --f-num: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --bar: 44px;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #15171a; --canvas: #1c1f23; --band: #22262b; --surface: #23272c; --line: #353a41;
-  --fg: #e3e6e8; --muted: #8e959c; --edge: #444b53; --edge-hi: #e3e6e8; --accent: #7cc48a; --hit: #f0a93a;
-  --shadow: 0 4px 18px rgba(0,0,0,.5);
-  --e0: #9a9a9a; --e1: #a57a58; --e2: #d05a5a; --e3: #c2bd45; --e4: #5cb85c; --e5: #4fb8b8; --e6: #7088e0; --e7: #c88fd0; --ea: #a768ae; color-scheme: dark } }
+  --paper: #0f1318; --sheet: #141a21; --ink: #e4e9ef; --dim: #8794a3; --rule: #27313c; --grid: #1d252e;
+  --card: #1b232c; --card-edge: #34404d; --wire: #3d4a58; --wire-hi: #e4e9ef; --accent: #5aa2ff; --mark: #f2a93b;
+  --sel: #5aa2ff; --shade: 0 6px 24px rgba(0, 0, 0, .55);
+  --e0: #9aa3ad; --e1: #c09270; --e2: #e2705f; --e3: #cfc04e; --e4: #5fbf6e; --e5: #4fc2c9; --e6: #7c94f0; --e7: #c98bd3; --ea: #b071bd;
+  color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #15171a; --canvas: #1c1f23; --band: #22262b; --surface: #23272c; --line: #353a41;
-  --fg: #e3e6e8; --muted: #8e959c; --edge: #444b53; --edge-hi: #e3e6e8; --accent: #7cc48a; --hit: #f0a93a;
-  --shadow: 0 4px 18px rgba(0,0,0,.5);
-  --e0: #9a9a9a; --e1: #a57a58; --e2: #d05a5a; --e3: #c2bd45; --e4: #5cb85c; --e5: #4fb8b8; --e6: #7088e0; --e7: #c88fd0; --ea: #a768ae; color-scheme: dark }
-html, body { height: 100%; }
-body { background: var(--bg); color: var(--fg); font-family: var(--f-ui); font-size: 15px; display: flex; flex-direction: column; overflow: hidden; }
-button, input, select { font: inherit; color: inherit; }
-header { display: flex; flex-direction: column; gap: 6px; padding-block: 8px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); border-bottom: 1px solid var(--line); background: var(--surface); position: relative; z-index: 5; }
-.row { display: flex; gap: 6px 12px; align-items: center; flex-wrap: wrap; min-width: 0; }
-h1 { font-size: 18px; font-weight: 700; margin: 0; white-space: nowrap; }
-.meta { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
-.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
-.seg button { border: 0; background: transparent; padding: 3px 10px; cursor: pointer; }
-.seg button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
-.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: thin; min-width: 0; padding-bottom: 2px; }
-.tabs button { flex: none; border: 1px solid var(--line); border-radius: 3px; background: transparent; padding: 2px 9px; cursor: pointer; white-space: nowrap; }
-.tabs button b { font-family: var(--f-mono); font-weight: 400; font-size: 12px; color: var(--muted); margin-left: 5px; }
-.tabs button b.m { color: var(--hit); }
-.tabs button[aria-pressed="true"] { border-color: var(--fg); background: var(--band); font-weight: 600; }
-.find { position: relative; flex: 1 1 220px; min-width: 0; max-width: 360px; }
-.find input, select { width: 100%; border: 1px solid var(--line); border-radius: 4px; background: var(--canvas); padding: 3px 8px; min-width: 0; }
-select { width: auto; max-width: 260px; }
-#results { position: absolute; top: 100%; left: 0; right: 0; margin-top: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; box-shadow: var(--shadow); max-height: 50vh; overflow-y: auto; z-index: 10; }
-#results button { display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 5px 8px; cursor: pointer; }
-#results button:hover, #results button:focus-visible { background: var(--band); }
-#results small { display: block; font-family: var(--f-mono); font-size: 11px; color: var(--muted); }
-label.chk { display: inline-flex; gap: 5px; align-items: center; font-size: 14px; color: var(--muted); white-space: nowrap; }
-.key { display: flex; gap: 4px 10px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
-.key span { display: inline-flex; align-items: center; gap: 4px; }
-.key i { width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-#stage { flex: 1; position: relative; overflow: hidden; background: var(--canvas); touch-action: none; cursor: grab; min-height: 0; }
-#stage.panning { cursor: grabbing; }
-svg { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-select: none; }
-.band { fill: var(--band); }
-#coordGridWorld { pointer-events: none; }
-.coord-grid-line { stroke: var(--muted); stroke-opacity: .22; vector-effect: non-scaling-stroke; }
-.coord-grid-label { fill: var(--muted); font-family: var(--f-mono); font-weight: 600; stroke: var(--canvas); stroke-width: 2px; stroke-linejoin: round; paint-order: stroke; pointer-events: none; }
-#empty-edition { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: 580px; width: calc(100% - 32px); padding: 22px 26px; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; z-index: 4; }
-#empty-edition h2 { margin: 0 0 12px; font-size: 22px; }
-#empty-edition p { margin: 0; color: var(--muted); line-height: 1.5; }
-#eras { position: absolute; left: 0; right: 0; top: 0; height: 26px; pointer-events: none; }
-#eras div { position: absolute; top: 0; height: 26px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); background: color-mix(in srgb, var(--surface) 88%, transparent); border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); overflow: hidden; white-space: nowrap; }
-#eras b { font-family: var(--f-mono); font-weight: 400; letter-spacing: 0; margin-left: 6px; text-transform: none; }
-.edge { fill: none; stroke: var(--edge); stroke-width: 1.2; }
-.edge.x { stroke-dasharray: 3 4; }
-.noX .edge.x:not(.hi) { display: none; }
-.edge.hi { stroke: var(--edge-hi); stroke-width: 2.2; }
-.dimmed .edge:not(.hi) { opacity: .08; }
-.node { cursor: pointer; }
-.node rect.box { fill: var(--surface); stroke: var(--edge); stroke-width: 1; }
-.node .bar { fill: var(--c); }
-.node text { fill: var(--fg); font-family: var(--f-ui); }
-.node .lbl { font-size: 13px; font-weight: 600; }
-.node .sub { font-size: 10px; fill: var(--muted); font-family: var(--f-mono); }
-.node .hub { fill: var(--c); }
-.node .sep { stroke: var(--line); stroke-width: 1; }
-.node .cost { font-family: var(--f-mono); font-size: 13px; font-weight: 500; text-anchor: middle; }
-.node .icon { fill: var(--c); fill-opacity: .28; stroke: var(--c); stroke-width: 1; }
-.node .hub { text-anchor: middle; font-size: 13px; }
-.node .pip { stroke: var(--c); stroke-width: 1.4; fill: none; }
-.node .pip.on { fill: var(--c); }
-.key .pips { font-size: 9px; letter-spacing: 1px; color: var(--fg); }
-.node.cyc rect.box { stroke: #d33; stroke-width: 2; }
-.node.match rect.box { stroke: var(--hit); stroke-width: 2.5; }
-.filtering .node:not(.match) { opacity: .25; }
-.dimmed .node:not(.on) { opacity: .15; }
-.node.sel rect.box { stroke: var(--edge-hi); stroke-width: 3; }
-.zoom { position: absolute; right: calc(12px + env(safe-area-inset-right, 0px)); top: 36px; display: flex; flex-direction: column; gap: 4px; }
-.zoom button { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); box-shadow: var(--shadow); font-size: 17px; cursor: pointer; }
-#info { position: absolute; right: calc(12px + env(safe-area-inset-right, 0px)); top: 36px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: 340px; margin-right: 46px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; box-shadow: var(--shadow); padding: 14px 16px; overflow-y: auto; }
-#close { position: absolute; top: 8px; right: 8px; border: 0; background: none; font-size: 18px; cursor: pointer; color: var(--muted); padding: 4px 8px; }
-#info h2 { margin: 0 0 2px; font-size: 20px; line-height: 1.15; text-wrap: balance; padding-right: 24px; }
-#info h3 { margin: 12px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-#info h3:first-of-type { margin-top: 0; }
-.def { font-family: var(--f-mono); font-size: 12px; color: var(--muted); word-break: break-all; }
-dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 12px 0; font-size: 14px; }
-dt { color: var(--muted); }
-dd { margin: 0; min-width: 0; word-break: break-word; }
-.desc { font-size: 14px; line-height: 1.45; margin: 0; }
-.links { display: flex; flex-wrap: wrap; gap: 4px; }
-.link { border: 1px solid var(--line); border-radius: 3px; background: transparent; padding: 2px 7px; font-size: 13px; cursor: pointer; text-align: left; }
-.link small { color: var(--muted); font-size: 11px; margin-left: 4px; }
-.link.off { border-style: dashed; color: var(--muted); cursor: default; }
-.muted { color: var(--muted); font-size: 13px; }
-@media (max-width: 760px) {
-  #info { left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); top: auto; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); width: auto; max-height: 55%; margin-right: 0; }
-  .key { display: none; }
-}
-@media (prefers-reduced-motion: no-preference) { .node rect.box { transition: stroke .12s; } }
-.ugroup { display: grid; gap: 3px; margin-bottom: 8px; }
-.ugroup > span { font-size: 12px; color: var(--muted); }
-.unlocks { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; max-height: 220px; overflow-y: auto; }
-.unlocks li { border: 1px solid var(--line); border-radius: 3px; padding: 1px 7px; font-size: 13px; background: var(--canvas); }
-.crumb { font-size: 13px; color: var(--muted); }
-.crumb a { color: var(--accent); text-decoration: none; }
-#loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 16px; }
-</style>
-<meta name="description" content="Explore offline research snapshots for Progression, ProgressionLESS, and the published Genesis pack.">
-<meta name="theme-color" content="#101a17">
-<link rel="canonical" href="https://cruesoe.github.io/progression-resources/research.html">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3a2e'/%3E%3Cpath d='M19 48V16h15c8 0 13 5 13 12s-5 12-13 12h-7v8zm8-15h7c3 0 5-2 5-5s-2-5-5-5h-7z' fill='%2395d5b2'/%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Progression Resources">
-<meta property="og:title" content="Progression research tree">
-<meta property="og:description" content="Explore offline research snapshots for Progression, ProgressionLESS, and the published Genesis pack.">
-<meta property="og:url" content="https://cruesoe.github.io/progression-resources/research.html">
-<style>
-/* Site palette, replacing the viewer's light/dark themes */
-:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
-  --bg: #0e1412; --canvas: #101a17; --band: #15201c; --surface: #15201c; --line: #2d463c;
-  --fg: #e8f5ef; --muted: #8aa99a; --edge: #3a5a4d; --edge-hi: #e8f5ef; --accent: #52b788; --hit: #f0a93a;
-  --shadow: 0 10px 40px rgba(0,0,0,.35);
-  --e0: #9a9a9a; --e1: #a57a58; --e2: #d05a5a; --e3: #c2bd45; --e4: #5cb85c; --e5: #4fb8b8; --e6: #7088e0; --e7: #c88fd0; --ea: #a768ae;
-  color-scheme: dark;
-}
-html, body { margin: 0; }
-[hidden] { display: none !important; }
+  --paper: #0f1318; --sheet: #141a21; --ink: #e4e9ef; --dim: #8794a3; --rule: #27313c; --grid: #1d252e;
+  --card: #1b232c; --card-edge: #34404d; --wire: #3d4a58; --wire-hi: #e4e9ef; --accent: #5aa2ff; --mark: #f2a93b;
+  --sel: #5aa2ff; --shade: 0 6px 24px rgba(0, 0, 0, .55);
+  --e0: #9aa3ad; --e1: #c09270; --e2: #e2705f; --e3: #cfc04e; --e4: #5fbf6e; --e5: #4fc2c9; --e6: #7c94f0; --e7: #c98bd3; --ea: #b071bd;
+  color-scheme: dark }
 *, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.35 var(--f-ui); display: flex; flex-direction: column; overflow: hidden; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.bar { flex: none; display: flex; align-items: center; gap: 6px; height: var(--bar); padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: max(8px, env(safe-area-inset-right, 0px)); background: var(--sheet); border-bottom: 1px solid var(--rule); position: relative; z-index: 6; }
+.ed { appearance: none; -webkit-appearance: none; border: 0; background: transparent; font-weight: 700; font-size: 17px; padding: 6px 22px 6px 6px; min-width: 0; max-width: 46vw; text-overflow: ellipsis; background-image: linear-gradient(45deg, transparent 50%, var(--dim) 50%), linear-gradient(135deg, var(--dim) 50%, transparent 50%); background-size: 5px 5px; background-position: right 9px top 55%, right 4px top 55%; background-repeat: no-repeat; }
+.seg { display: inline-flex; flex: none; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 4px 10px; font-size: 14px; color: var(--dim); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--sheet); }
+.sp { flex: 1; }
+.icon { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 6px; background: transparent; }
+.icon svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+.icon[aria-expanded="true"] { background: var(--paper); }
+
+.tabs { flex: none; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 6px max(8px, env(safe-area-inset-right, 0px)) 6px max(8px, env(safe-area-inset-left, 0px)); background: var(--sheet); border-bottom: 1px solid var(--rule); }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { flex: none; border: 1px solid var(--rule); border-radius: 999px; background: transparent; padding: 2px 11px; font-size: 14px; white-space: nowrap; }
+.tabs button b { font: 500 11px var(--f-num); color: var(--dim); margin-left: 5px; }
+.tabs button b.m { color: var(--mark); }
+.tabs button[aria-pressed="true"] { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
+.tabs button[aria-pressed="true"] b { color: inherit; opacity: .7; }
+.tabs .hl { display: inline-flex; align-items: center; gap: 4px; border-color: var(--mark); color: var(--mark); }
+
+.drop { position: absolute; top: var(--bar); left: 0; right: 0; z-index: 8; background: var(--sheet); border-bottom: 1px solid var(--rule); box-shadow: var(--shade); padding-block: 10px; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); display: grid; gap: 10px; max-height: 70vh; overflow-y: auto; }
+.drop input[type=search], .drop select { width: 100%; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); padding: 8px 10px; font-size: 16px; }
+#results { display: grid; }
+#results button { text-align: left; border: 0; border-top: 1px solid var(--rule); background: transparent; padding: 8px 2px; display: grid; gap: 1px; }
+#results small { font: 11px var(--f-num); color: var(--dim); }
+.opt { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+.opt input { width: 18px; height: 18px; accent-color: var(--accent); }
+.foot { display: flex; flex-wrap: wrap; gap: 4px 14px; font: 11px var(--f-num); color: var(--dim); }
+.foot a { color: var(--accent); text-decoration: none; font-family: var(--f-ui); font-size: 14px; }
+
+#stage { flex: 1; min-height: 0; position: relative; overflow: hidden; background: var(--paper); touch-action: none; cursor: grab; }
+#stage.panning { cursor: grabbing; }
+#svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; -webkit-user-select: none; }
+.era-band { fill: var(--sheet); }
+.grid { stroke: var(--grid); stroke-width: 1; vector-effect: non-scaling-stroke; fill: none; }
+.era-line { stroke: var(--rule); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.edge { fill: none; stroke: var(--wire); stroke-width: 1.3; }
+.edge.x { stroke-dasharray: 4 4; }
+.noX .edge.x:not(.hi) { display: none; }
+.edge.hi { stroke: var(--wire-hi); stroke-width: 2.4; }
+.dim .edge:not(.hi) { opacity: .1; }
+.node { cursor: pointer; }
+.node .box { fill: var(--card); stroke: var(--card-edge); stroke-width: 1; }
+.node .stripe { fill: var(--c); }
+.node .t { fill: var(--ink); font: 600 12.5px var(--f-ui); }
+.node .cost { fill: var(--dim); font: 500 10px var(--f-num); text-anchor: end; }
+.node .pip { fill: none; stroke: var(--c); stroke-width: 1.2; }
+.node .pip.on { fill: var(--c); }
+.node .hub { fill: var(--c); }
+.far .node text, .far .node .pip, .far .node .hub { display: none; }
+.far .node .box { stroke: none; }
+.far .node .stripe { width: 100%; opacity: .55; }
+.node.match .box { stroke: var(--mark); stroke-width: 2.5; }
+.filter .node:not(.match) { opacity: .22; }
+.dim .node:not(.on) { opacity: .16; }
+.node.sel .box { stroke: var(--sel); stroke-width: 3; }
+.node.cyc .box { stroke: #d33; stroke-width: 2; }
+
+.ruler-x, .ruler-y, .corner { position: absolute; background: color-mix(in srgb, var(--sheet) 94%, transparent); z-index: 3; pointer-events: none; overflow: hidden; font: 500 10px var(--f-num); color: var(--dim); }
+.ruler-x { left: 22px; right: 0; top: 0; height: 34px; border-bottom: 1px solid var(--rule); }
+.ruler-y { left: 0; top: 34px; bottom: 0; width: 22px; border-right: 1px solid var(--rule); }
+.corner { left: 0; top: 0; width: 22px; height: 34px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); z-index: 4; }
+.ruler-x .era { position: absolute; top: 0; height: 18px; display: flex; align-items: center; gap: 5px; padding-left: 6px; border-left: 2px solid var(--c); font: 700 11px var(--f-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.ruler-x .era b { font: 400 10px var(--f-num); color: var(--dim); letter-spacing: 0; }
+.ruler-x .n, .ruler-y .n { position: absolute; text-align: center; white-space: nowrap; }
+.ruler-x .n { top: 19px; height: 14px; line-height: 14px; }
+.ruler-y .n { left: 0; width: 21px; }
+.ruler-x .n.on, .ruler-y .n.on { color: var(--sel); font-weight: 600; }
+
+.zoom { position: absolute; right: calc(10px + env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 6px; z-index: 4; }
+.zoom button { width: 42px; height: 42px; border: 1px solid var(--rule); border-radius: 10px; background: var(--sheet); box-shadow: var(--shade); font: 500 20px var(--f-num); display: grid; place-items: center; }
+.zoom svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
+
+#info { position: absolute; z-index: 5; background: var(--sheet); box-shadow: var(--shade); overflow-y: auto; overscroll-behavior: contain; left: 0; right: 0; bottom: 0; max-height: 58%; border-top: 1px solid var(--rule); border-radius: 14px 14px 0 0; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); display: grid; gap: 12px; align-content: start; }
+@media (min-width: 900px) {
+  #info { left: auto; top: 44px; bottom: 12px; right: 64px; width: 360px; max-height: none; border: 1px solid var(--rule); border-radius: 10px; padding: 16px; }
+}
+#info .top { display: flex; align-items: flex-start; gap: 8px; }
+#info .top > div { flex: 1; min-width: 0; }
+#info .mod { font-size: 13px; color: var(--dim); }
+#info .mod a { color: var(--accent); text-decoration: none; }
+#info h2 { margin: 2px 0 0; font-size: 21px; line-height: 1.15; font-weight: 700; text-wrap: balance; }
+#close { flex: none; border: 0; background: var(--paper); border-radius: 50%; width: 32px; height: 32px; color: var(--dim); font-size: 15px; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.fact { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--rule); border-radius: 6px; padding: 3px 8px; font-size: 14px; background: var(--card); }
+.fact.ref { font: 600 14px var(--f-num); border-color: var(--sel); color: var(--sel); }
+.fact i { width: 9px; height: 9px; border-radius: 2px; background: var(--c); }
+.fact .pips { font-size: 9px; letter-spacing: 1px; color: var(--c); }
+#info h3 { margin: 0 0 5px; font: 700 11px var(--f-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.chips li, .link { border: 1px solid var(--rule); border-radius: 5px; padding: 2px 8px; font-size: 14px; background: transparent; text-align: left; }
+.link { border-color: var(--card-edge); background: var(--card); }
+.link small { color: var(--dim); font-size: 12px; margin-left: 4px; }
+.link.off { border-style: dashed; color: var(--dim); }
+.ug { display: grid; gap: 3px; }
+.ug + .ug { margin-top: 6px; }
+.ug > span { font-size: 12px; color: var(--dim); }
+.desc { margin: 0; font-size: 14px; line-height: 1.45; color: var(--dim); max-width: 65ch; }
+.none { color: var(--dim); font-size: 14px; }
+.ids { font: 11px var(--f-num); color: var(--dim); word-break: break-all; display: grid; gap: 2px; }
+#loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); }
+@media (prefers-reduced-motion: no-preference) { #info { animation: up .16s ease-out; } @keyframes up { from { transform: translateY(12px); opacity: 0; } } }
 </style>
+<meta name="theme-color" content="#e9edf1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a21" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141a21'/%3E%3Cpath d='M16 16h12v12H16zM36 36h12v12H36zM28 22h8v20h0' stroke='%235aa2ff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
 
 
-<header>
-  <nav class="crumb" id="crumb" hidden><a href="./">Progression Resources</a> · <a href="catalog.html">Catalog</a></nav>
-  <div class="row"><h1 id="h1">Progression research tree</h1><span class="meta" id="meta"></span></div>
-  <div class="row">
-    <div class="seg" role="group" aria-label="Edition" id="eds"></div>
-    <div class="seg" role="group" aria-label="Layout"><button id="vOne" aria-pressed="true">Combined</button><button id="vTabs" aria-pressed="false">Tabs</button></div>
-    <div class="find"><input id="q" type="search" placeholder="Find a project or mod" autocomplete="off" aria-label="Find a project or mod"><div id="results" hidden></div></div>
-    <select id="mod" aria-label="Highlight a mod"><option value="">Highlight a mod…</option></select>
-    <label class="chk"><input type="checkbox" id="xera" checked> Lines between eras</label>
-    <label class="chk" title="Show lettered rows and numbered columns"><input type="checkbox" id="coordGrid"> Grid</label>
-  </div>
-  <div class="tabs" id="tabs" role="group" aria-label="Research tabs"></div>
-  <div class="key" id="key"></div>
-  <div class="meta" id="edition-note"></div>
-</header>
+<div class="bar">
+  <select class="ed" id="ed" aria-label="Edition"></select>
+  <div class="seg" role="group" aria-label="Layout"><button id="vOne" aria-pressed="true">Combined</button><button id="vTabs" aria-pressed="false">Tabs</button></div>
+  <span class="sp"></span>
+  <button class="icon" id="bFind" aria-label="Find a project" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+  <button class="icon" id="bMenu" aria-label="Options" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+<div class="drop" id="find" hidden>
+  <input id="q" type="search" placeholder="Project, defName or mod" autocomplete="off" aria-label="Find a project">
+  <div id="results"></div>
+</div>
+<div class="drop" id="menu" hidden>
+  <select id="mod" aria-label="Highlight a mod"></select>
+  <label class="opt"><input type="checkbox" id="xera" checked> Lines between eras</label>
+  <div class="foot" id="foot"></div>
+</div>
+<div class="tabs" id="tabs" role="group" aria-label="Research tabs"></div>
 <div id="stage">
-  <div id="empty-edition" role="status" hidden><h2>Genesis research tree</h2><p>The Genesis edition has been added, but its current research definitions, prerequisites, and layout positions have not yet been verified. No invented projects or connections are shown. Progression and ProgressionLESS remain available.</p></div>
-  <svg id="svg"><g id="world"><g id="bands"></g><g id="coordGridWorld"></g><g id="edges"></g><g id="nodes"></g></g></svg>
-  <div id="eras"></div>
-  <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Show whole tab">⤢</button></div>
+  <svg id="svg"><g id="world"><g id="bands"></g><path id="grid" class="grid"></path><g id="eraLines"></g><g id="edges"></g><g id="nodes"></g></g></svg>
+  <div class="ruler-x" id="rx"></div><div class="ruler-y" id="ry"></div><div class="corner"></div>
+  <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Fit the height"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg></button></div>
   <div id="info" hidden></div>
-  <div id="loading">Loading the research tree…</div>
+  <div id="loading">Loading…</div>
 </div>
 
 <script id="data" type="application/json"></script>
 <script>
 (async () => {
-// embedded data (single page), or fetched from research/tree.json (the Progression Resources site)
 const RAW = document.getElementById('data').textContent.trim();
 const SITE = !RAW;
 let ROOT;
-try { ROOT = SITE ? await fetch('research/tree.json', {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }) : JSON.parse(RAW); }
-catch { document.getElementById('loading').textContent = 'The research tree could not be loaded. Reload the page to try again.'; return; }
+try { ROOT = SITE ? await fetch('research/tree.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }) : JSON.parse(RAW); }
+catch { document.getElementById('loading').textContent = 'Could not load the tree. Reload to try again.'; return; }
 document.getElementById('loading').hidden = true;
-document.getElementById('crumb').hidden = !SITE;
 const EDS = ROOT.editions || { Progression: ROOT };
-// Genesis is a separate edition; do not substitute Progression research for it.
-if (!EDS.Genesis) EDS.Genesis = { projects: [], meta: { pending: true } };
 const MODS = ROOT.mods || {};
-const SX = 190, SY = 100, TOP = 36;
-// card size: the one Research: Organized lays the edition out for (meta.card), else vanilla's
-let W = 140, H = 50;
-// Research: Organized's card geometry (CardMetrics): icon box and separator, title area, cost column
-let COST_W = 64;
-const IN = 4, ICON = 32, SEP1 = IN + ICON + 2 * IN, NAME_X = SEP1 + 1 + 12, PIP = 7, PIP_GAP = 3, PIP_ROW_GAP = 2, COST_LINE = 16;
-const measureCtx = document.createElement('canvas').getContext('2d');
-const textW = s => { measureCtx.font = '600 13px "Barlow Semi Condensed", "Arial Narrow", sans-serif'; return measureCtx.measureText(s).width; };
-// the title in up to two lines of `width`, as the card wraps it; the second line is clipped if it still doesn't fit
-function wrap2(s, width) {
-  if (textW(s) <= width) return [s];
-  const words = s.split(' '); let a = '';
-  while (words.length && textW((a ? a + ' ' : '') + words[0]) <= width) a += (a ? ' ' : '') + words.shift();
-  if (!a) a = words.shift() || '';
-  let b = words.join(' ');
-  if (b && textW(b) > width) { while (b.length > 1 && textW(b + '…') > width) b = b.slice(0, -1); b += '…'; }
-  return b ? [a, b] : [a];
-}
+
+// Cards sit in Research: Organized's columns and rows; only the drawn cell size is the page's own.
+const CW = 140, CH = 60, CARD_W = 130, CARD_H = 52, RULE_X = 22, RULE_Y = 34, PAD = 10;
 const LEVELS = ['Undefined', 'Animal', 'Neolithic', 'Medieval', 'Industrial', 'Spacer', 'Ultra', 'Archotech'];
-const ERA_NAMES = { Undefined: 'No era', Animal: 'Animal' };
+const ERA_NAMES = { Undefined: 'No era' };
 const str = v => typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '';
-let edition, META, TAB_LABELS, ALL, byDef;
+const cap = s => s ? s[0].toUpperCase() + s.slice(1) : '';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const eraName = lv => ERA_NAMES[LEVELS[lv]] || LEVELS[lv];
+const eraColor = p => p.ct === 'Anomaly' || p.ot === 'Anomaly' ? 'var(--ea)' : `var(--e${p.lv})`;
+const source = p => p.k === 'vanilla' ? (p.s === 'Core' ? 'Vanilla' : p.s + ' (DLC)') : p.k === 'fork' ? 'ProgressionLESS ' + p.s : p.s;
+const costText = p => p.c && isFinite(+p.c) ? Math.round(+p.c).toLocaleString('en-US') : p.c;
+const rowName = i => { let s = ''; for (let n = i + 1; n > 0; n = Math.floor((n - 1) / 26)) s = String.fromCharCode(65 + (n - 1) % 26) + s; return s; };
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+
+let edition, META, TAB_LABELS, ALL, byDef, PITCH_Y;
 function load(ed) {
   const D = EDS[ed]; edition = ed; META = D.meta || {}; TAB_LABELS = D.tabs || {};
-  W = +META.card?.width || 140; H = +META.card?.height || 50; COST_W = +META.card?.costColumn || 64;
   if (!D.ready) {
-    D.all = D.projects.filter(p => !p.na && p.ot);
+    D.all = (D.projects || []).filter(p => !p.na && p.ot);
     for (const p of D.all) {
-      for (const k of ['l', 'tl', 'c', 'ds', 's', 'mr', 'rt', 'hub', 'chub', 'ot', 'ct', 'k']) p[k] = str(p[k]);
+      for (const k of ['l', 'tl', 'c', 'ds', 's', 'mr', 'rt', 'hub', 'chub', 'ot', 'ct', 'k', 'f']) p[k] = str(p[k]);
       p.level = +p.lv || 0; p.levels = +p.lvs || 0; if (p.level < 1 || p.level > p.levels) p.level = p.levels = 0;
       p.uk = Array.isArray(p.uk) ? p.uk.map(str) : [];
       p.p = Array.isArray(p.p) ? [...new Set(p.p.map(str))].filter(d => d && d !== p.d) : [];
@@ -220,65 +213,61 @@ function load(ed) {
     }
     D.byDef = new Map(D.all.map(p => [p.d, p]));
     for (const p of D.all) for (const q of p.p) D.byDef.get(q)?.kids.push(p.d);
+    D.pitchY = minStep(D.all.flatMap(p => [+p.cy || 0, +p.oy || 0])) || 0.61;
     D.ready = true;
   }
-  ALL = D.all; byDef = D.byDef;
+  ALL = D.all; byDef = D.byDef; PITCH_Y = D.pitchY;
 }
-const eraColor = p => p.ct === 'Anomaly' || p.ot === 'Anomaly' ? 'var(--ea)' : `var(--e${p.lv})`;
-const cap = s => s ? s[0].toUpperCase() + s.slice(1) : '';
-const clip = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const tabName = t => t === 'Main' && mode === 'one' ? 'Combined' : cap(TAB_LABELS[t]) || t.replace(/^Tab/, '').replace(/^[A-Za-z]+_/, '').replace(/([a-z])([A-Z])/g, '$1 $2');
-const source = p => p.k === 'vanilla' ? (p.s === 'Core' ? 'Vanilla' : p.s + ' (DLC)') : p.k === 'fork' ? 'ProgressionLESS ' + p.s : p.s;
-const costText = p => p.c && isFinite(+p.c) ? Math.round(+p.c).toLocaleString('en-US') : p.c;
+function minStep(vals) {
+  const s = [...new Set(vals.map(v => +v.toFixed(3)))].sort((a, b) => a - b);
+  let m = Infinity; for (let i = 1; i < s.length; i++) { const d = s[i] - s[i - 1]; if (d > 0.01 && d < m) m = d; }
+  return isFinite(m) ? m : 0;
+}
 
 let mode = 'one', tab = null, sel = null, modFilter = '';
-const $ = id => document.getElementById(id);
-const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
-let gridEnabled = store.get('pt-grid') === 'on';
-$('coordGrid').checked = gridEnabled;
 const T = p => mode === 'one' ? p.ct : p.ot;
 const X = p => (mode === 'one' ? +p.cx : +p.ox) || 0;
 const Y = p => (mode === 'one' ? +p.cy : +p.oy) || 0;
 const HUB = p => mode === 'one' ? p.chub : p.hub;
+const tabName = t => t === 'Main' && mode === 'one' ? 'Combined' : cap(TAB_LABELS[t]) || t.replace(/^Tab/, '').replace(/^[A-Za-z]+_/, '').replace(/([a-z])([A-Z])/g, '$1 $2');
 function tabsOf() {
   const order = META.tabOrder || [];
-  const ts = [...new Set(ALL.map(T))];
   const rank = t => t === 'Main' ? -1 : order.indexOf(t) < 0 ? 999 : order.indexOf(t);
-  return ts.sort((a, b) => rank(a) - rank(b) || tabName(a).localeCompare(tabName(b)));
+  return [...new Set(ALL.map(T))].sort((a, b) => rank(a) - rank(b) || tabName(a).localeCompare(tabName(b)));
 }
 
 const PARAMS = new URLSearchParams(SITE ? location.search : '');
 let booted = false;
 load(EDS[PARAMS.get('ed')] ? PARAMS.get('ed') : EDS[store.get('pt-edition')] ? store.get('pt-edition') : Object.keys(EDS)[0]);
-function renderHeader() {
+
+function renderChrome() {
+  $('ed').innerHTML = Object.keys(EDS).map(e => `<option value="${esc(e)}"${e === edition ? ' selected' : ''}>${esc(e)}</option>`).join('');
   const mods = new Map(); for (const p of ALL) mods.set(source(p), (mods.get(source(p)) || 0) + 1);
   if (!mods.has(modFilter)) modFilter = '';
-  $('mod').innerHTML = '<option value="">Highlight a mod…</option>' + [...mods].sort((a, b) => a[0].localeCompare(b[0])).map(([m, n]) => `<option value="${esc(m)}">${esc(m)} (${n})</option>`).join('');
+  $('mod').innerHTML = '<option value="">Highlight a mod</option>' + [...mods].sort((a, b) => a[0].localeCompare(b[0])).map(([m, n]) => `<option value="${esc(m)}">${esc(m)} · ${n}</option>`).join('');
   $('mod').value = modFilter;
-  $('meta').textContent = META.pending ? 'Research data awaiting verification' : `${ALL.length} projects from ${META.mods || '?'} mods · built ${META.generated || ''}`;
-  $('h1').textContent = edition + ' research tree';
-  $('edition-note').textContent = (edition === 'Genesis' ? 'Published Genesis Steam collection.' : edition === 'ProgressionLESS' ? 'Progression collections with published ProgressionLESS replacements.' : 'The three published Progression collections.') + ' Offline XML snapshot for RimWorld 1.7; runtime-generated research and custom patch operations may differ. Cruesoe\'s mods include changes not yet released on the Workshop. Costs and cost levels are from Research: Costs. Layout follows Research: Organized\'s full screen view.';
-  if (META.unavailableItems?.length) $('edition-note').textContent += ` ${META.unavailableItems.length} collection items could not be read.`;
-  $('eds').innerHTML = Object.keys(EDS).map(e => `<button data-ed="${esc(e)}" aria-pressed="${e === edition}">${esc(e)}</button>`).join('');
-  $('eds').hidden = Object.keys(EDS).length < 2;
-  $('key').innerHTML = META.pending ? '' : LEVELS.map((l, i) => ALL.some(p => p.lv === i) ? `<span><i style="--c:var(--e${i})"></i>${ERA_NAMES[l] || l}</span>` : '').join('') + '<span><i style="--c:var(--ea)"></i>Anomaly</span><span>▲ major hub · △ minor hub</span>'
-    + (ALL.some(p => p.levels) ? '<span><b class="pips">●●○</b> cost level in its era (Research: Costs)</span>' : '');
+  $('foot').innerHTML = (SITE ? '<a href="./">Home</a><a href="catalog.html">Catalog</a>' : '') + `<span>${ALL.length} projects · ${esc(META.mods || '?')} mods · ${esc(META.generated || '')}</span>`;
 }
-$('eds').addEventListener('click', e => {
-  const b = e.target.closest('[data-ed]'); if (!b || b.dataset.ed === edition) return;
+$('ed').onchange = () => {
   const keepSel = sel, keepTab = tab;
-  load(b.dataset.ed); store.set('pt-edition', edition); renderHeader();
+  load($('ed').value); store.set('pt-edition', edition); renderChrome();
   const p = keepSel && byDef.get(keepSel);
   show(p ? T(p) : tabsOf().includes(keepTab) ? keepTab : tabsOf()[0], p ? keepSel : null);
-});
+};
 function renderTabs() {
-  $('tabs').innerHTML = tabsOf().map(t => {
+  const ts = tabsOf();
+  const chips = ts.length > 1 || modFilter ? ts.map(t => {
     const n = ALL.filter(p => T(p) === t), m = modFilter ? n.filter(p => source(p) === modFilter).length : 0;
     return `<button data-tab="${esc(t)}" aria-pressed="${t === tab}">${esc(tabName(t))}<b class="${m ? 'm' : ''}">${modFilter ? m + '/' : ''}${n.length}</b></button>`;
-  }).join('');
+  }) : [];
+  if (modFilter) chips.push(`<button class="hl" data-clear aria-label="Stop highlighting ${esc(modFilter)}">${esc(modFilter)} ✕</button>`);
+  $('tabs').innerHTML = chips.join('');
+  $('tabs').hidden = !chips.length;
 }
-$('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab); });
+$('tabs').addEventListener('click', e => {
+  if (e.target.closest('[data-clear]')) { modFilter = ''; $('mod').value = ''; applyFilter(); renderTabs(); syncUrl(); return; }
+  const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab);
+});
 function setMode(m) {
   mode = m; store.set('pt-mode', m);
   $('vOne').setAttribute('aria-pressed', m === 'one'); $('vTabs').setAttribute('aria-pressed', m === 'tabs');
@@ -287,194 +276,158 @@ function setMode(m) {
 }
 $('vOne').onclick = () => setMode('one'); $('vTabs').onclick = () => setMode('tabs');
 $('xera').onchange = () => $('svg').classList.toggle('noX', !$('xera').checked);
-$('coordGrid').onchange = () => {
-  gridEnabled = $('coordGrid').checked;
-  store.set('pt-grid', gridEnabled ? 'on' : 'off');
-  if (gridEnabled) scheduleGrid();
-  else $('coordGridWorld').textContent = '';
-};
 $('mod').onchange = () => { modFilter = $('mod').value; applyFilter(); renderTabs(); syncUrl(); };
+function toggleDrop(id, open) {
+  for (const [d, b] of [['find', 'bFind'], ['menu', 'bMenu']]) {
+    const on = d === id && (open ?? $(d).hidden);
+    $(d).hidden = !on; $(b).setAttribute('aria-expanded', on);
+  }
+  if (id === 'find' && !$('find').hidden) $('q').focus();
+}
+$('bFind').onclick = () => toggleDrop('find');
+$('bMenu').onclick = () => toggleDrop('menu');
 
 const world = $('world'), stage = $('stage'), info = $('info');
 const NS = 'http://www.w3.org/2000/svg';
 const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
-let nodeEls = new Map(), edgeEls = [], bands = [], gridRegions = [], WORLD_W = 0, WORLD_H = 0, onTab = [];
-function show(t, select_ = null) {
+const textW = (() => { const c = document.createElement('canvas').getContext('2d'); return s => { c.font = '600 12.5px "Archivo Narrow", "Arial Narrow", sans-serif'; return c.measureText(s).width; }; })();
+function wrap2(s, w) {
+  if (textW(s) <= w) return [s];
+  const words = s.split(' '); let a = '';
+  while (words.length && textW((a ? a + ' ' : '') + words[0]) <= w) a += (a ? ' ' : '') + words.shift();
+  if (!a) { a = words.shift() || ''; while (a.length > 1 && textW(a + '…') > w) a = a.slice(0, -1); if (a !== s) a += words.length ? '' : '…'; }
+  let b = words.join(' ');
+  if (b && textW(b) > w) { while (b.length > 1 && textW(b + '…') > w) b = b.slice(0, -1); b += '…'; }
+  return b ? [a, b] : [a];
+}
+
+let nodeEls = new Map(), edgeEls = [], onTab = [], eras = [], COLS = 0, ROWS = 0, WORLD_W = 0, WORLD_H = 0;
+function show(t, want = null) {
   tab = t; store.set('pt-tab-' + mode, t);
   renderTabs();
-  for (const g of ['bands', 'coordGridWorld', 'edges', 'nodes']) $(g).textContent = '';
+  for (const g of ['bands', 'eraLines', 'edges', 'nodes']) $(g).textContent = '';
   nodeEls = new Map(); edgeEls = [];
   onTab = ALL.filter(p => T(p) === t);
-  $('empty-edition').hidden = onTab.length > 0;
-  if (!onTab.length) {
-    gridRegions = []; bands = []; WORLD_W = 1; WORLD_H = 1; sel = null;
-    $('eras').textContent = ''; info.hidden = true; syncUrl();
-    return;
-  }
+  if (!onTab.length) { COLS = ROWS = 0; $('grid').setAttribute('d', ''); $('rx').textContent = $('ry').textContent = ''; select(null); return; }
   const minX = Math.min(...onTab.map(X)), minY = Math.min(...onTab.map(Y));
-  for (const p of onTab) { p.px = (X(p) - minX) * SX + 20; p.py = (Y(p) - minY) * SY + TOP + 10; }
-  WORLD_W = Math.max(...onTab.map(p => p.px)) + W + 20; WORLD_H = Math.max(...onTab.map(p => p.py)) + H + 20;
-  // Overlay cell spacing comes from the displayed card centers, which can be closer than one source-unit step.
-  const gridSpacing = (values, fallback) => {
-    const sorted = [...new Set(values.map(v => +v.toFixed(4)))].sort((a, b) => a - b);
-    let pitch = Infinity;
-    for (let i = 1; i < sorted.length; i++) {
-      const delta = sorted[i] - sorted[i - 1];
-      if (delta > 0.0001) pitch = Math.min(pitch, delta);
-    }
-    return Number.isFinite(pitch) ? pitch : fallback;
-  };
-  gridRegions = [];
-  for (const lv of new Set(onTab.map(p => p.lv))) {
-    const ps = onTab.filter(p => p.lv === lv);
-    const xs = ps.map(p => p.px + W / 2), ys = ps.map(p => p.py + H / 2);
-    const sx = gridSpacing(xs, SX), sy = gridSpacing(ys, SY);
-    const x0 = Math.min(...xs) - sx / 2, y0 = Math.min(...ys) - sy / 2;
-    const cols = Math.round((Math.max(...xs) - Math.min(...xs)) / sx) + 1;
-    const rows = Math.round((Math.max(...ys) - Math.min(...ys)) / sy) + 1;
-    gridRegions.push({ lv, era: ERA_NAMES[LEVELS[lv]] || LEVELS[lv],
-      x0, y0, sx, sy, cols, rows, x1: x0 + cols * sx, y1: y0 + rows * sy });
-  }
-  // era blocks: contiguous column ranges per tech level
-  bands = [];
+  const pitchX = minStep(onTab.map(X)) || 1;
+  for (const p of onTab) { p.col = Math.round((X(p) - minX) / pitchX); p.row = Math.round((Y(p) - minY) / PITCH_Y); p.px = p.col * CW + (CW - CARD_W) / 2; p.py = p.row * CH + (CH - CARD_H) / 2; }
+  COLS = Math.max(...onTab.map(p => p.col)) + 1; ROWS = Math.max(...onTab.map(p => p.row)) + 1;
+  WORLD_W = COLS * CW; WORLD_H = ROWS * CH;
+
+  eras = [];
   for (let i = 0; i < LEVELS.length; i++) {
     const ps = onTab.filter(p => p.lv === i); if (!ps.length) continue;
-    bands.push({ name: ERA_NAMES[LEVELS[i]] || LEVELS[i], x0: Math.min(...ps.map(p => p.px)), x1: Math.max(...ps.map(p => p.px)) + W, n: ps.length });
+    eras.push({ lv: i, name: eraName(i), c0: Math.min(...ps.map(p => p.col)), c1: Math.max(...ps.map(p => p.col)), n: ps.length });
   }
-  bands.sort((a, b) => a.x0 - b.x0);
-  const overlapping = bands.some((b, i) => i && b.x0 < bands[i - 1].x1 - 1);
-  if (overlapping) bands = [{ name: tabName(t), x0: 20, x1: WORLD_W - 20, n: onTab.length }];
-  bands.forEach((b, i) => { if (i % 2 === 0 && bands.length > 1) el('rect', { class: 'band', x: b.x0 - 20, y: 0, width: b.x1 - b.x0 + 40, height: WORLD_H }, $('bands')); });
-  $('eras').innerHTML = bands.map(b => `<div>${esc(b.name)}<b>${b.n}</b></div>`).join('');
-  for (const p of onTab) for (const d of p.p) {
-    const a = byDef.get(d); if (!a || T(a) !== t || p.hp.includes(d)) continue;
-    const x1 = a.px + W, y1 = a.py + H / 2, x2 = p.px, y2 = p.py + H / 2, dx = Math.max(30, Math.abs(x2 - x1) / 2);
-    edgeEls.push({ from: d, to: p.d, e: el('path', { d: `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`, class: 'edge' + (a.lv !== p.lv ? ' x' : '') }, $('edges')) });
+  eras.sort((a, b) => a.c0 - b.c0);
+  if (eras.some((e, i) => i && e.c0 <= eras[i - 1].c1)) eras = [{ lv: -1, name: tabName(t), c0: 0, c1: COLS - 1, n: onTab.length }];
+  eras.forEach((e, i) => {
+    if (i % 2 === 0 && eras.length > 1) el('rect', { class: 'era-band', x: e.c0 * CW, y: 0, width: (e.c1 - e.c0 + 1) * CW, height: WORLD_H }, $('bands'));
+    if (i) el('line', { class: 'era-line', x1: e.c0 * CW, y1: 0, x2: e.c0 * CW, y2: WORLD_H }, $('eraLines'));
+  });
+  let d = '';
+  for (let c = 0; c <= COLS; c++) d += `M${c * CW},0V${WORLD_H}`;
+  for (let r = 0; r <= ROWS; r++) d += `M0,${r * CH}H${WORLD_W}`;
+  $('grid').setAttribute('d', d);
+
+  for (const p of onTab) for (const q of p.p) {
+    const a = byDef.get(q); if (!a || T(a) !== t || p.hp.includes(q)) continue;
+    const x1 = a.px + CARD_W, y1 = a.py + CARD_H / 2, x2 = p.px, y2 = p.py + CARD_H / 2, dx = Math.max(16, Math.abs(x2 - x1) / 2);
+    edgeEls.push({ from: q, to: p.d, e: el('path', { d: `M${x1},${y1}C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`, class: 'edge' + (a.lv !== p.lv ? ' x' : '') }, $('edges')) });
   }
+  const textX = 11, textRight = CARD_W - 12;
   for (const p of onTab) {
     const n = el('g', { class: 'node' + (p.cyc ? ' cyc' : ''), transform: `translate(${p.px},${p.py})`, 'data-d': p.d, style: `--c:${eraColor(p)}` }, $('nodes'));
-    el('rect', { class: 'box', width: W, height: H, rx: 3 }, n);
-    // as Research: Organized's card: icon box (era color here, hub mark), title wrapping onto two lines, cost column with level pips below the cost
-    el('rect', { class: 'icon', x: IN, y: (H - ICON) / 2, width: ICON, height: ICON, rx: 3 }, n);
-    const h = HUB(p); if (h === 'major' || h === 'minor') el('text', { x: IN + ICON / 2, y: H / 2 + 5, class: 'hub' }, n).textContent = h === 'major' ? '▲' : '△';
-    const sep2 = W - IN - COST_W - 4 - 1, right = sep2 - 8, costX = W - IN - COST_W / 2;
-    el('line', { class: 'sep', x1: SEP1, y1: 0, x2: SEP1, y2: H }, n);
-    el('line', { class: 'sep', x1: sep2, y1: 0, x2: sep2, y2: H }, n);
-    const lines = wrap2(cap(p.l || p.d), Math.max(20, right - NAME_X));
-    lines.forEach((s, i) => { el('text', { x: NAME_X, y: H / 2 + 4.5 + (lines.length === 2 ? (i ? 7.5 : -7.5) : 0), class: 'lbl' }, n).textContent = s; });
-    if (p.levels) {
-      const top = (H - COST_LINE - PIP_ROW_GAP - PIP) / 2, pipsW = p.levels * PIP + (p.levels - 1) * PIP_GAP;
-      el('text', { x: costX, y: top + COST_LINE / 2 + 4.5, class: 'cost' }, n).textContent = costText(p) || '—';
-      for (let i = 0; i < p.levels; i++)
-        el('circle', { class: 'pip' + (i < p.level ? ' on' : ''), cx: costX - pipsW / 2 + i * (PIP + PIP_GAP) + PIP / 2, cy: top + COST_LINE + PIP_ROW_GAP + PIP / 2, r: PIP / 2 - 0.7 }, n);
-    } else el('text', { x: costX, y: H / 2 + 4.5, class: 'cost' }, n).textContent = costText(p) || '—';
+    el('rect', { class: 'box', width: CARD_W, height: CARD_H, rx: 5 }, n);
+    el('rect', { class: 'stripe', width: 5, height: CARD_H, rx: 2 }, n);
+    const h = HUB(p);
+    if (h === 'major' || h === 'minor') el('path', { class: 'hub', d: `M${CARD_W - 1},1 v${h === 'major' ? 12 : 8} l-${h === 'major' ? 12 : 8},-${h === 'major' ? 12 : 8}z` }, n);
+    wrap2(cap(p.l || p.d), textRight - textX).forEach((s, i) => { el('text', { class: 't', x: textX, y: 16 + i * 13.5 }, n).textContent = s; });
+    el('text', { class: 'cost', x: CARD_W - 7, y: CARD_H - 7 }, n).textContent = costText(p) || '—';
+    const r = 2.6, gap = 2.4;
+    for (let i = 0; i < p.levels; i++) el('circle', { class: 'pip' + (i < p.level ? ' on' : ''), cx: textX + r + i * (2 * r + gap), cy: CARD_H - 10.5, r }, n);
     nodeEls.set(p.d, n);
   }
   applyFilter();
-  select(select_ && byDef.get(select_) && T(byDef.get(select_)) === t ? select_ : null);
-  if (select_) center(byDef.get(select_)); else fitHeight();
+  const w = want && byDef.get(want);
+  select(w && T(w) === t ? want : null);
+  if (w && T(w) === t) center(w); else home();
 }
 function applyFilter() {
-  $('svg').classList.toggle('filtering', !!modFilter);
+  $('svg').classList.toggle('filter', !!modFilter);
   for (const [d, n] of nodeEls) n.classList.toggle('match', !!modFilter && source(byDef.get(d)) === modFilter);
 }
 
-
-// Research Atlas reference: era + row letters (A, B, ... Z, AA) + column number, on the displayed layout.
-function rowLetters(index) {
-  let name = '';
-  for (let n = index + 1; n > 0; n = Math.floor((n - 1) / 26))
-    name = String.fromCharCode(65 + (n - 1) % 26) + name;
-  return name;
-}
-function gridReference(p) {
-  const g = gridRegions.find(r => r.lv === p.lv);
-  if (!g || !Number.isFinite(p.px) || !Number.isFinite(p.py)) return '—';
-  const col = Math.max(0, Math.min(g.cols - 1, Math.round((p.px + W / 2 - g.x0 - g.sx / 2) / g.sx))) + 1;
-  const row = Math.max(0, Math.min(g.rows - 1, Math.round((p.py + H / 2 - g.y0 - g.sy / 2) / g.sy)));
-  return g.era + ' ' + rowLetters(row) + col;
-}
-// Redraws only the visible part of the grid; the line and label stride grows at distant zooms.
-let gridFrame = null;
-function scheduleGrid() {
-  if (!gridEnabled || gridFrame !== null) return;
-  gridFrame = requestAnimationFrame(() => { gridFrame = null; drawGrid(); });
-}
-function drawGrid() {
-  const root = $('coordGridWorld');
-  root.textContent = '';
-  if (!gridEnabled || !gridRegions.length) return;
-  const viewport = stage.getBoundingClientRect(), k = view.k;
-  if (!viewport.width || !viewport.height || !k) return;
-  const left = -view.x / k, right = (viewport.width - view.x) / k;
-  const top = (26 - view.y) / k, bottom = (viewport.height - view.y) / k;
-  for (const g of gridRegions) {
-    const lineStepX = Math.max(1, Math.ceil(15 / (g.sx * k)));
-    const lineStepY = Math.max(1, Math.ceil(15 / (g.sy * k)));
-    const labelStepX = Math.max(1, Math.ceil(54 / (g.sx * k)));
-    const labelStepY = Math.max(1, Math.ceil(32 / (g.sy * k)));
-    const x0 = Math.max(g.x0, left), x1 = Math.min(g.x1, right);
-    const y0 = Math.max(g.y0, top), y1 = Math.min(g.y1, bottom);
-    if (x1 <= x0 || y1 <= y0) continue;
-    const c0 = Math.max(0, Math.floor((x0 - g.x0) / g.sx));
-    const c1 = Math.min(g.cols, Math.ceil((x1 - g.x0) / g.sx));
-    const r0 = Math.max(0, Math.floor((y0 - g.y0) / g.sy));
-    const r1 = Math.min(g.rows, Math.ceil((y1 - g.y0) / g.sy));
-    for (let c = Math.ceil(c0 / lineStepX) * lineStepX; c <= c1; c += lineStepX) {
-      const x = g.x0 + c * g.sx;
-      el('line', { x1:x, y1:y0, x2:x, y2:y1, class:'coord-grid-line' }, root);
-    }
-    for (let r = Math.ceil(r0 / lineStepY) * lineStepY; r <= r1; r += lineStepY) {
-      const y = g.y0 + r * g.sy;
-      el('line', { x1:x0, y1:y, x2:x1, y2:y, class:'coord-grid-line' }, root);
-    }
-    const fontSize = 12 / k;
-    // Prints A1 / B1 / A2 in cell corners at about 12 screen pixels.
-    for (let c = Math.ceil(c0 / labelStepX) * labelStepX; c < c1; c += labelStepX) {
-      for (let r = Math.ceil(r0 / labelStepY) * labelStepY; r < r1; r += labelStepY) {
-        const x = g.x0 + c * g.sx, y = g.y0 + r * g.sy;
-        if (x + 5 / k < x0 || y + 15 / k < y0) continue;
-        el('text', { x:x + 5 / k, y:y + 15 / k,
-          'font-size':fontSize, class:'coord-grid-label' }, root).textContent = rowLetters(r) + (c + 1);
-      }
-    }
-  }
-}
-
 let view = { x: 0, y: 0, k: 1 };
+const area = () => { const r = stage.getBoundingClientRect(); return { w: r.width - RULE_X, h: r.height - RULE_Y, r }; };
+function clampView() {
+  const { w, h } = area(), ww = WORLD_W * view.k, wh = WORLD_H * view.k;
+  const fit = (pos, size, avail) => { const a = PAD, b = avail - size - PAD; return Math.min(Math.max(a, b), Math.max(Math.min(a, b), pos)); };
+  view.x = RULE_X + fit(view.x - RULE_X, ww, w);
+  view.y = RULE_Y + fit(view.y - RULE_Y, wh, h);
+}
 function apply() {
+  clampView();
   world.setAttribute('transform', `translate(${view.x},${view.y}) scale(${view.k})`);
-  [...$('eras').children].forEach((d, i) => { const b = bands[i]; d.style.left = view.x + (b.x0 - 20) * view.k + 'px'; d.style.width = (b.x1 - b.x0 + 40) * view.k + 'px'; });
-  scheduleGrid();
+  $('svg').classList.toggle('far', view.k < 0.42);
+  drawRulers();
 }
-function fitAll() {
-  const r = stage.getBoundingClientRect();
-  view.k = Math.min(1, Math.max(0.05, Math.min(r.width / WORLD_W, (r.height - 26) / WORLD_H)));
-  view.x = Math.max(0, (r.width - WORLD_W * view.k) / 2); view.y = 26 - TOP * view.k; apply();
+function drawRulers() {
+  const { r } = area(), k = view.k, sx = CW * k, sy = CH * k;
+  const selP = sel && byDef.get(sel);
+  const step = (px, min) => Math.max(1, Math.ceil(min / px));
+  let hx = '';
+  for (const e of eras) {
+    const x = view.x - RULE_X + e.c0 * sx, w = (e.c1 - e.c0 + 1) * sx;
+    if (x + w < 0 || x > r.width) continue;
+    const left = Math.max(x, 0);
+    hx += `<div class="era" style="left:${left}px;width:${Math.max(0, x + w - left)}px;--c:${e.lv < 0 ? 'var(--dim)' : `var(--e${e.lv})`}">${esc(e.name)}<b>${e.n}</b></div>`;
+  }
+  const cs = step(sx, 26), c0 = Math.max(0, Math.floor((RULE_X - view.x) / sx)), c1 = Math.min(COLS - 1, Math.ceil((r.width - view.x) / sx));
+  for (let c = c0; c <= c1; c++) {
+    const on = selP && selP.col === c;
+    if (c % cs && !on) continue;
+    hx += `<div class="n${on ? ' on' : ''}" style="left:${view.x - RULE_X + c * sx}px;width:${sx}px">${c + 1}</div>`;
+  }
+  $('rx').innerHTML = hx;
+  let hy = '';
+  const rs = step(sy, 14);
+  for (let i = 0; i < ROWS; i++) {
+    const on = selP && selP.row === i;
+    if (i % rs && !on) continue;
+    hy += `<div class="n${on ? ' on' : ''}" style="top:${view.y - RULE_Y + i * sy}px;height:${sy}px;line-height:${sy}px">${rowName(i)}</div>`;
+  }
+  $('ry').innerHTML = hy;
 }
-// opening view, as the game's window: the tree fills the height, starts at its left edge and runs off to the right
-function fitHeight() {
-  const r = stage.getBoundingClientRect();
-  view.k = Math.min(1, Math.max(0.05, (r.height - 26) / WORLD_H));
-  if (WORLD_W * view.k < r.width) return fitAll();
-  view.x = 0; view.y = 26 - TOP * view.k; apply();
+// as the game's full screen window: the whole height when it stays readable, from the left edge
+function home() {
+  const { w, h } = area();
+  const fitH = (h - 2 * PAD) / WORLD_H, fitAll = Math.min(fitH, (w - 2 * PAD) / WORLD_W);
+  view.k = Math.min(1, Math.max(fitAll, Math.max(fitH, 0.8)));
+  view.x = RULE_X + PAD; view.y = RULE_Y + PAD; apply();
 }
-function center(p) { if (!p) return; const r = stage.getBoundingClientRect(); view.k = Math.max(view.k, 0.7); view.x = r.width / 2 - (p.px + W / 2) * view.k; view.y = r.height / 2 - (p.py + H / 2) * view.k; apply(); }
-function zoomAt(f, cx, cy) { const k = Math.min(2.5, Math.max(0.04, view.k * f)); view.x = cx - (cx - view.x) * k / view.k; view.y = cy - (cy - view.y) * k / view.k; view.k = k; apply(); }
-// wheel scrolls the tree sideways, as the game's window; Ctrl + wheel (and trackpad pinch) zooms
+function fitHeight() { const { h } = area(); const k = Math.min(1.6, (h - 2 * PAD) / WORLD_H); view.x = RULE_X + PAD + (view.x - RULE_X - PAD) * k / view.k; view.k = k; view.y = RULE_Y + PAD; apply(); }
+function center(p) { if (!p) return; const { w, h } = area(); view.k = Math.max(view.k, 0.8); view.x = RULE_X + w / 2 - (p.px + CARD_W / 2) * view.k; view.y = RULE_Y + Math.min(h / 2, h * (innerWidth < 900 ? .25 : .5)) - (p.py + CARD_H / 2) * view.k; apply(); }
+function zoomAt(f, cx, cy) { const k = Math.min(2.5, Math.max(0.08, view.k * f)); view.x = cx - (cx - view.x) * k / view.k; view.y = cy - (cy - view.y) * k / view.k; view.k = k; apply(); }
 stage.addEventListener('wheel', e => {
+  if (e.target.closest('#info')) return;
   e.preventDefault(); const r = stage.getBoundingClientRect();
   if (e.ctrlKey) return zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top);
-  const d = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * (e.deltaMode === 1 ? 40 : 1);
-  view.x = Math.min(r.width / 2, Math.max(r.width / 2 - WORLD_W * view.k, view.x - d)); apply();
+  const m = e.deltaMode === 1 ? 40 : 1;
+  if (e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) { view.x -= (e.deltaX || e.deltaY) * m; }
+  else view.x -= e.deltaY * m;
+  apply();
 }, { passive: false });
-const mid = () => { const r = stage.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+const mid = () => { const { r } = area(); return [RULE_X + (r.width - RULE_X) / 2, RULE_Y + (r.height - RULE_Y) / 2]; };
 $('zin').onclick = () => zoomAt(1.3, ...mid());
-$('zout').onclick = () => zoomAt(0.77, ...mid());
-$('zfit').onclick = fitAll;
+$('zout').onclick = () => zoomAt(1 / 1.3, ...mid());
+$('zfit').onclick = fitHeight;
+
 const pts = new Map(); let gesture = null;
 stage.addEventListener('pointerdown', e => {
   if (e.target.closest('.zoom, #info')) return;
+  toggleDrop(null);
   stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
   const n = e.target.closest('.node');
   gesture = { sx: e.clientX, sy: e.clientY, vx: view.x, vy: view.y, node: pts.size === 1 && n ? n.dataset.d : null, moved: pts.size > 1, dist: 0 };
@@ -489,7 +442,7 @@ stage.addEventListener('pointermove', e => {
     gesture.dist = d; gesture.moved = true; return;
   }
   const dx = e.clientX - gesture.sx, dy = e.clientY - gesture.sy;
-  if (!gesture.moved && Math.hypot(dx, dy) < 6) return;
+  if (!gesture.moved && Math.hypot(dx, dy) < 8) return;
   gesture.moved = true; stage.classList.add('panning');
   view.x = gesture.vx + dx; view.y = gesture.vy + dy; apply();
 });
@@ -500,67 +453,59 @@ const end = e => {
   if (!pts.size) { if (!gesture.moved) select(gesture.node); gesture = null; }
 };
 stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
+addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('find').hidden || !$('menu').hidden) toggleDrop(null); else select(null); } });
 
 function chain(d, key) { const out = new Set(), todo = [d]; while (todo.length) { const p = byDef.get(todo.pop()); if (!p) continue; for (const q of p[key]) if (!out.has(q)) { out.add(q); todo.push(q); } } return out; }
+const ref = p => p && Number.isInteger(p.row) ? rowName(p.row) + (p.col + 1) : '—';
 function linkBtn(d, from) {
   const p = byDef.get(d);
-  if (!p) return `<span class="link off" title="Not in this load">${esc(d)}</span>`;
-  const other = T(p) !== T(from) ? `<small>${esc(tabName(T(p)))}</small>` : '';
-  const hidden = from.hp.includes(d) ? '<small>hidden</small>' : '';
-  return `<button class="link" data-go="${esc(d)}">${esc(cap(p.l) || d)}${other}${hidden}</button>`;
+  if (!p) return `<span class="link off">${esc(d)}</span>`;
+  const where = T(p) !== T(from) ? tabName(T(p)) : ref(p);
+  return `<button class="link" data-go="${esc(d)}">${esc(cap(p.l) || d)}<small>${esc(where)}${from.hp.includes(d) ? ' · hidden' : ''}</small></button>`;
 }
-function select(d) {
-  if (sel) nodeEls.get(sel)?.classList.remove('sel');
-  sel = d;
-  const p = d && byDef.get(d);
-  for (const n of nodeEls.values()) n.classList.remove('on');
-  for (const e of edgeEls) e.e.classList.remove('hi');
-  $('svg').classList.toggle('dimmed', !!p);
-  info.hidden = !p;
-  syncUrl();
-  if (!p) return;
-  const up = chain(d, 'p'), down = chain(d, 'kids'), on = new Set([d, ...up, ...down]);
-  for (const x of on) nodeEls.get(x)?.classList.add('on');
-  nodeEls.get(d)?.classList.add('sel');
-  for (const e of edgeEls) if (on.has(e.from) && on.has(e.to) && ((up.has(e.from) || e.from === d) && (up.has(e.to) || e.to === d) || (down.has(e.to) && (down.has(e.from) || e.from === d)))) { e.e.classList.add('hi'); e.e.parentNode.appendChild(e.e); }
-  const hub = HUB(p);
-  info.innerHTML = `<button id="close" aria-label="Close">✕</button>
-    <h3>${esc(source(p))}${modLink(p)}</h3>
-    <h2>${esc(cap(p.l) || p.d)}</h2>
-    <div class="def">${esc(p.d)}</div>
-    <div style="margin-top:12px">${unlockList(p)}</div>
-    <dl>
-      <dt>Era</dt><dd>${esc(p.tl || 'none')}${p.rt && p.rt !== (p.tl || 'Undefined') ? ` → ${esc(p.rt)} (raised to its prerequisites)` : ''}</dd>
-      <dt>Cost</dt><dd>${esc(costText(p) || '—')}${p.levels ? ` · level ${p.level} of ${p.levels}` : ''}</dd>
-      <dt>Grid</dt><dd>${esc(gridReference(p))} <small>(${mode === 'one' ? 'combined' : 'tabs'} · ${esc(edition)})</small></dd>
-      <dt>Position</dt><dd>X ${X(p).toFixed(2)}, Y ${Y(p).toFixed(2)} (display)</dd>
-      <dt>Tab</dt><dd>${esc(tabName(p.ot))} (tabs) · ${esc(p.ct === 'Main' ? 'Combined' : tabName(p.ct))} (combined)</dd>
-      ${hub ? `<dt>Layout</dt><dd>${esc(cap(hub))}${hub === 'major' || hub === 'minor' ? ' hub' : ''}</dd>` : ''}
-      ${p.cyc ? '<dt>Warning</dt><dd>On a prerequisite cycle</dd>' : ''}
-      ${p.mr ? `<dt>Needs mod</dt><dd class="def">${esc(p.mr)}</dd>` : ''}
-      <dt>Chain</dt><dd>${up.size} before, ${down.size} after</dd>
-      ${p.f ? `<dt>File</dt><dd class="def">${esc(p.f)}</dd>` : ''}
-    </dl>
-    ${p.ds ? `<p class="desc">${esc(p.ds)}</p>` : ''}
-    <h3>Requires</h3><div class="links">${p.p.length ? p.p.map(q => linkBtn(q, p)).join('') : '<span class="muted">Nothing</span>'}</div>
-    <h3>Leads to</h3><div class="links">${p.kids.length ? p.kids.map(q => linkBtn(q, p)).join('') : '<span class="muted">Nothing</span>'}</div>`;
-}
-// what finishing the project unlocks, grouped the way a player looks for it
 const UNLOCK_KINDS = [['building', 'Buildings'], ['vehicle', 'Vehicles'], ['item', 'Items'], ['floor', 'Floors'], ['plant', 'Plants'], ['creature', 'Creatures'], ['surgery', 'Surgeries'], ['ritual', 'Rituals']];
 function unlockList(p) {
-  if (!p.u.length) return '<h3>Unlocks</h3><p class="muted">Nothing directly</p>';
-  const kinds = Array.isArray(p.uk) && p.uk.length === p.u.length ? p.uk : p.u.map(() => 'item');
+  if (!p.u.length) return '';
+  const kinds = p.uk.length === p.u.length ? p.uk : p.u.map(() => 'item');
   const groups = UNLOCK_KINDS.map(([k, name]) => [name, p.u.filter((_, i) => kinds[i] === k)]).filter(g => g[1].length);
-  return `<h3>Unlocks · ${p.u.length}</h3>` + groups.map(([name, list]) =>
-    `<div class="ugroup"><span>${name}</span><ul class="unlocks">${list.map(l => `<li>${esc(cap(l))}</li>`).join('')}</ul></div>`).join('');
+  return `<section><h3>Unlocks ${p.u.length}</h3>` + groups.map(([name, list]) => `<div class="ug">${groups.length > 1 ? `<span>${name}</span>` : ''}<ul class="chips">${list.map(l => `<li>${esc(cap(l))}</li>`).join('')}</ul></div>`).join('') + '</section>';
 }
-// the project's mod: its catalog entry on the site, otherwise its Workshop page
 function modLink(p) {
-  const m = MODS[source(p)]; if (!m || !m.id) return '';
-  return SITE && m.catalog ? ` · <a href="catalog.html?q=${encodeURIComponent(m.id)}">in the catalog</a>`
-    : ` · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${encodeURIComponent(m.id)}" target="_blank" rel="noopener">Workshop</a>`;
+  const m = MODS[source(p)], name = esc(source(p));
+  if (!m || !m.id) return name;
+  return SITE && m.catalog ? `<a href="catalog.html?q=${encodeURIComponent(m.id)}">${name}</a>`
+    : `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${encodeURIComponent(m.id)}" target="_blank" rel="noopener">${name}</a>`;
 }
-// shareable state on the site: edition, layout, highlighted mod and selected project
+function select(d) {
+  sel = d && byDef.get(d) && nodeEls.has(d) ? d : null;
+  const p = sel && byDef.get(sel);
+  for (const n of nodeEls.values()) n.classList.remove('on', 'sel');
+  for (const e of edgeEls) e.e.classList.remove('hi');
+  $('svg').classList.toggle('dim', !!p);
+  info.hidden = !p;
+  syncUrl(); drawRulers();
+  if (!p) return;
+  const up = chain(sel, 'p'), down = chain(sel, 'kids'), on = new Set([sel, ...up, ...down]);
+  for (const x of on) nodeEls.get(x)?.classList.add('on');
+  nodeEls.get(sel)?.classList.add('sel');
+  for (const e of edgeEls) if ((up.has(e.from) || e.from === sel) && (up.has(e.to) || e.to === sel) || (down.has(e.to) && (down.has(e.from) || e.from === sel))) { e.e.classList.add('hi'); e.e.parentNode.appendChild(e.e); }
+  const hub = HUB(p), other = mode === 'one' ? p.ot : p.ct;
+  const raised = p.rt && p.tl && p.rt !== p.tl ? ` <small>from ${esc(p.tl)}</small>` : '';
+  const pips = p.levels ? ` <span class="pips">${'●'.repeat(p.level)}${'○'.repeat(p.levels - p.level)}</span>` : '';
+  info.innerHTML = `<div class="top"><div><div class="mod">${modLink(p)}</div><h2>${esc(cap(p.l) || p.d)}</h2></div><button id="close" aria-label="Close">✕</button></div>
+    <div class="facts" style="--c:${eraColor(p)}">
+      <span class="fact ref" title="Row and column">${ref(p)}</span>
+      <span class="fact"><i></i>${esc(p.rt || 'No era')}${raised}</span>
+      <span class="fact">${esc(costText(p) || '—')}${pips}</span>
+      ${hub === 'major' || hub === 'minor' ? `<span class="fact">${cap(hub)} hub</span>` : ''}
+      ${p.cyc ? '<span class="fact">On a prerequisite cycle</span>' : ''}
+    </div>
+    ${unlockList(p)}
+    <section><h3>Requires</h3><div class="chips">${p.p.length ? p.p.map(q => linkBtn(q, p)).join('') : '<span class="none">Nothing</span>'}</div></section>
+    <section><h3>Leads to</h3><div class="chips">${p.kids.length ? p.kids.map(q => linkBtn(q, p)).join('') : '<span class="none">Nothing</span>'}</div></section>
+    ${p.ds ? `<p class="desc">${esc(p.ds)}</p>` : ''}
+    <div class="ids"><span>${esc(p.d)}</span><span>${mode === 'one' ? 'Tabs' : 'Combined'}: ${esc(other === 'Main' ? 'Combined' : tabName(other))}</span>${p.mr ? `<span>Needs ${esc(p.mr)}</span>` : ''}${p.f ? `<span>${esc(p.f)}</span>` : ''}</div>`;
+}
 function syncUrl() {
   if (!SITE || !booted) return;
   const u = new URL(location.href), s = u.searchParams;
@@ -570,31 +515,29 @@ function syncUrl() {
   sel ? s.set('p', sel) : s.delete('p');
   history.replaceState(null, '', u);
 }
-function go(d) { const p = byDef.get(d); if (!p) return; if (T(p) !== tab) show(T(p), d); else { select(d); center(p); } }
+function go(d) { const p = byDef.get(d); if (!p) return; toggleDrop(null); if (T(p) !== tab) show(T(p), d); else { select(d); center(p); } }
 info.addEventListener('click', e => { if (e.target.closest('#close')) return select(null); const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
 
 const q = $('q'), results = $('results');
 q.addEventListener('input', () => {
   const s = q.value.trim().toLowerCase();
-  if (s.length < 2) { results.hidden = true; return; }
-  const hits = ALL.filter(p => (p.l || '').toLowerCase().includes(s) || p.d.toLowerCase().includes(s) || p.s.toLowerCase().includes(s)).slice(0, 40);
-  results.innerHTML = hits.length ? hits.map(p => `<button data-go="${esc(p.d)}">${esc(cap(p.l) || p.d)}<small>${esc(source(p))} · ${esc(tabName(T(p)))}</small></button>`).join('') : '<div class="muted" style="padding:6px 8px">No match</div>';
-  results.hidden = false;
+  if (s.length < 2) { results.textContent = ''; return; }
+  const hits = ALL.filter(p => (p.l || '').toLowerCase().includes(s) || p.d.toLowerCase().includes(s) || source(p).toLowerCase().includes(s)).slice(0, 50);
+  results.innerHTML = hits.length ? hits.map(p => `<button data-go="${esc(p.d)}"><span>${esc(cap(p.l) || p.d)}</span><small>${esc(source(p))} · ${esc(tabName(T(p)))} · ${esc(p.rt || 'No era')}</small></button>`).join('') : '<span class="none">No match</span>';
 });
-results.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (!b) return; results.hidden = true; go(b.dataset.go); });
-document.addEventListener('pointerdown', e => { if (!e.target.closest('.find')) results.hidden = true; });
-q.addEventListener('keydown', e => { if (e.key === 'Escape') { results.hidden = true; q.blur(); } if (e.key === 'Enter') results.querySelector('button')?.click(); });
+results.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
+q.addEventListener('keydown', e => { if (e.key === 'Enter') results.querySelector('button')?.click(); });
 
 if (PARAMS.get('mod')) modFilter = PARAMS.get('mod');
-renderHeader();
 mode = PARAMS.get('view') === 'tabs' || (!PARAMS.get('view') && store.get('pt-mode') === 'tabs') ? 'tabs' : 'one';
 $('vOne').setAttribute('aria-pressed', mode === 'one'); $('vTabs').setAttribute('aria-pressed', mode === 'tabs');
+renderChrome();
 const saved = store.get('pt-tab-' + mode);
 requestAnimationFrame(() => {
   booted = true;
   const want = PARAMS.get('p') && byDef.get(PARAMS.get('p'));
   if (want) return show(T(want), want.d);
-  if (modFilter) { // the tab holding most of the highlighted mod's projects
+  if (modFilter) {
     const n = new Map(); for (const p of ALL) if (source(p) === modFilter) n.set(T(p), (n.get(T(p)) || 0) + 1);
     const best = [...n].sort((a, b) => b[1] - a[1])[0]; if (best) return show(best[0]);
   }
