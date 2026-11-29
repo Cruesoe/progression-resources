@@ -4,98 +4,75 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Progression Resources</title>
-<meta name="description" content="Explore Progression, ProgressionLESS, and Genesis research. Search the mods in ferny's three Progression collections.">
-<meta name="theme-color" content="#101a17">
+<meta name="description" content="Research trees for Progression, ProgressionLESS and Genesis, and a catalog of ferny's Progression collections.">
+<meta name="theme-color" content="#e9edf1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a21" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://cruesoe.github.io/progression-resources/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3a2e'/%3E%3Cpath d='M19 48V16h15c8 0 13 5 13 12s-5 12-13 12h-7v8zm8-15h7c3 0 5-2 5-5s-2-5-5-5h-7z' fill='%2395d5b2'/%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Progression Resources">
-<meta property="og:title" content="Progression Resources">
-<meta property="og:description" content="Explore Progression, ProgressionLESS, and Genesis research. Search the mods in ferny's three Progression collections.">
-<meta property="og:url" content="https://cruesoe.github.io/progression-resources/">
-<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141a21'/%3E%3Cpath d='M16 16h12v12H16zM36 36h12v12H36zM28 22h8v20h0' stroke='%235aa2ff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-  /* Layout: a short landing page in the catalog's palette; two resource cards, then the collections. */
-  :root {
-    --bg: #0e1412; --panel: #15201c; --panel-2: #1b2a25; --line: #2d463c;
-    --text: #e8f5ef; --muted: #8aa99a; --accent: #52b788; --accent-2: #95d5b2;
-    --core: #40916c; --content: #d4a373; --cosmetics: #c77dff; --less: #7cc4d8;
-    color-scheme: dark;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
-  a { color: var(--accent-2); }
-  .wrap { max-width: 980px; margin: 0 auto; padding-block: 40px 28px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); display: grid; gap: 32px; }
-  h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); letter-spacing: .2px; text-wrap: balance; }
-  .lede { margin: 8px 0 0; color: var(--muted); max-width: 62ch; font-size: 16px; }
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-  .card { display: grid; gap: 10px; align-content: start; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; text-decoration: none; color: inherit; transition: border-color .15s, background .15s; }
-  .card:hover, .card:focus-visible { border-color: var(--accent); background: var(--panel-2); }
-  .card h2 { margin: 0; font-size: 20px; color: var(--accent-2); }
-  .card p { margin: 0; color: var(--muted); }
-  .card .figures { display: flex; flex-wrap: wrap; gap: 6px 16px; font-variant-numeric: tabular-nums; font-size: 14px; }
-  .card .figures b { color: var(--text); font-size: 18px; margin-right: 4px; }
-  .card .go { color: var(--accent); font-weight: 600; }
-  section h3 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
-  .links { display: flex; flex-wrap: wrap; gap: 8px; }
-  .links a { border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; text-decoration: none; font-size: 14px; }
-  .links a:hover, .links a:focus-visible { border-color: var(--accent); }
-  .links a.core { color: #95d5b2; border-color: var(--core); }
-  .links a.content { color: #f1d4b1; border-color: var(--content); }
-  .links a.cosmetics { color: #e0b0ff; border-color: var(--cosmetics); }
-  .links a.less { color: #b9e3ee; border-color: var(--less); }
-  footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+:root {
+  --paper: #e9edf1; --sheet: #f6f8fa; --ink: #18202a; --dim: #5d6a78; --rule: #c6ced7; --grid: #d3dae2; --accent: #1f6fd1;
+  --f-ui: "Archivo Narrow", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  --f-num: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper: #0f1318; --sheet: #141a21; --ink: #e4e9ef; --dim: #8794a3; --rule: #27313c; --grid: #1a2129; --accent: #5aa2ff; color-scheme: dark } }
+:root[data-theme="dark"] { --paper: #0f1318; --sheet: #141a21; --ink: #e4e9ef; --dim: #8794a3; --rule: #27313c; --grid: #1a2129; --accent: #5aa2ff; color-scheme: dark }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { min-height: 100vh; background: var(--paper); color: var(--ink); font: 16px/1.4 var(--f-ui);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 28px 28px; }
+main { max-width: 560px; margin: 0 auto; padding-block: 28px 40px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 22px; }
+h1 { margin: 0; font-size: 26px; font-weight: 700; }
+h2 { margin: 0 0 8px; font: 700 12px var(--f-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.list { display: grid; background: var(--sheet); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.list a { display: flex; align-items: baseline; gap: 10px; padding: 13px 14px; color: var(--ink); text-decoration: none; font-size: 18px; font-weight: 600; }
+.list a + a { border-top: 1px solid var(--rule); }
+.list a:hover, .list a:focus-visible { background: var(--paper); }
+.list b { margin-left: auto; font: 500 13px var(--f-num); color: var(--dim); }
+.list.small a { font-size: 15px; font-weight: 500; padding: 10px 14px; }
+.meta { font: 12px var(--f-num); color: var(--dim); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 </style>
 </head>
 <body>
-<main class="wrap">
-  <div>
-    <h1>Progression Resources</h1>
-    <p class="lede">Explore Progression, ProgressionLESS, and Genesis research. Search the mods in ferny's three Progression collections.</p>
-  </div>
-
-  <div class="cards">
-    <a class="card" href="catalog.html">
-      <h2>Catalog</h2>
-      <p>Every mod in the three Progression collections. Search by title, Workshop ID or packageId, filter by collection or category, and see which mods add research.</p>
-      <div class="figures" id="catalog-figures"></div>
-      <span class="go">Open the catalog →</span>
-    </a>
-    <a class="card" href="research.html">
-      <h2>Research tree</h2>
-      <p>Compare Progression, ProgressionLESS, and the published Genesis pack. Find projects, prerequisites, and unlocks in combined or tabbed layouts. These offline snapshots use RimWorld 1.7 XML; runtime-generated research and custom patch operations may differ.</p>
-      <div class="figures" id="research-figures"></div>
-      <span class="go">Open the research tree →</span>
-    </a>
-  </div>
-
+<main>
+  <h1>Progression Resources</h1>
   <section>
-    <h3>Steam Workshop collections</h3>
-    <div class="links">
-      <a class="core" href="https://steamcommunity.com/workshop/filedetails/?id=3521297585" target="_blank" rel="noopener">The Progression Modpack (1/3)</a>
-      <a class="content" href="https://steamcommunity.com/workshop/filedetails/?id=3521319712" target="_blank" rel="noopener">The Progression Content (2/3)</a>
-      <a class="cosmetics" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3637541646" target="_blank" rel="noopener">The Progression Cosmetics (3/3)</a>
-      <a class="less" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502" target="_blank" rel="noopener">ProgressionLESS</a>
-      <a class="less" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429" target="_blank" rel="noopener">Genesis</a>
-    </div>
+    <h2>Research tree</h2>
+    <nav class="list">
+      <a href="research.html">Progression <b id="n-Progression"></b></a>
+      <a href="research.html?ed=ProgressionLESS">ProgressionLESS <b id="n-ProgressionLESS"></b></a>
+      <a href="research.html?ed=Genesis">Genesis <b id="n-Genesis"></b></a>
+    </nav>
   </section>
-
-  <footer>
-    An unofficial helper by Cruesoe, not an official Progression site. The catalog refreshes from Steam every Sunday; the research tree is rebuilt from the mods' files when the pack changes.
-    <span id="built"></span>
-  </footer>
+  <section>
+    <h2>Catalog</h2>
+    <nav class="list"><a href="catalog.html">All mods <b id="n-mods"></b></a></nav>
+  </section>
+  <section>
+    <h2>Steam collections</h2>
+    <nav class="list small">
+      <a href="https://steamcommunity.com/workshop/filedetails/?id=3521297585" target="_blank" rel="noopener">The Progression Modpack (1/3)</a>
+      <a href="https://steamcommunity.com/workshop/filedetails/?id=3521319712" target="_blank" rel="noopener">The Progression Content (2/3)</a>
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3637541646" target="_blank" rel="noopener">The Progression Cosmetics (3/3)</a>
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502" target="_blank" rel="noopener">ProgressionLESS</a>
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3798004429" target="_blank" rel="noopener">Genesis</a>
+    </nav>
+  </section>
+  <div class="meta" id="built"></div>
 </main>
 <script>
 (async () => {
-  const fmt = n => Number.isFinite(Number(n)) ? Number(n).toLocaleString('en-GB') : '—';
+  const fmt = n => Number.isFinite(Number(n)) ? Number(n).toLocaleString('en-GB') : '';
   try {
-    const s = await fetch('research/summary.json', {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    document.getElementById('catalog-figures').innerHTML = `<span><b>${fmt(s.packMods)}</b>mods</span><span><b>${fmt(s.researchMods)}</b>add research</span>`;
-    document.getElementById('research-figures').innerHTML = ['Progression', 'ProgressionLESS', 'Genesis'].map(ed => `<span><b>${fmt(s.projects[ed])}</b>${ed}</span>`).join('');
-    document.getElementById('built').textContent = `Research tree built ${s.built}.`;
-  } catch { /* figures are optional */ }
+    const s = await fetch('research/summary.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    for (const ed of ['Progression', 'ProgressionLESS', 'Genesis']) document.getElementById('n-' + ed).textContent = fmt(s.projects[ed]);
+    document.getElementById('n-mods').textContent = fmt(s.packMods);
+    document.getElementById('built').textContent = 'Research built ' + s.built;
+  } catch {}
 })();
 </script>
 </body>
