@@ -1,5 +1,5 @@
 The Progression — categorized catalog
-Steam snapshot: 24 November 2026
+Steam snapshot: 29 November 2026
 
 ========================================================================
 Frameworks & libraries  (31)
@@ -448,7 +448,7 @@ Quality of life  (51)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2853567450
   - No Max Bills: Redux
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526216885
-  - Path Avoid (1.6 Rebuild)
+  - Path Avoid (1.6/1.7)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3779284077
   - Perfect Placement
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628576625
@@ -480,10 +480,6 @@ Quality of life  (51)
 ========================================================================
 Textures & retextures  (74)
 ========================================================================
-  - Alpha Animals Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920418046
-  - Workshop item 3809376831
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3809376831
   - [AV] Mechanoid Skins
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3667667489
   - [CF] Anomaly Upscaled 2x
@@ -508,6 +504,8 @@ Textures & retextures  (74)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579
   - [TW1.7]雪人贴图重置 Retexture~Snow man
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3482433222
+  - Alpha Animals Retexture
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920418046
   - Alpha Genes - Forsaken Gear Retexture
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3705620674
   - BallGames (Retexture)
@@ -628,16 +626,12 @@ Textures & retextures  (74)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724679401
   - VPE - Luminis (Retexture)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721818780
+  - Workshop item 3809376831
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3809376831
 
 ========================================================================
 Hair, bodies & animations  (77)
 ========================================================================
-  - Workshop item 2768240773
-    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2768240773
-  - Workshop item 3626568203
-    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626568203
-  - Workshop item 3626568306
-    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626568306
   - [ADOPTED] Stubbly Facial Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3821528132
   - [NL] Facial Animation - WIP
@@ -784,11 +778,17 @@ Hair, bodies & animations  (77)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1879950403
   - Won hair_women 
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1886150617
+  - Workshop item 2768240773
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2768240773
+  - Workshop item 3626568203
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626568203
+  - Workshop item 3626568306
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626568306
   - Yayo's Animation (Continued)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2877292196
 
 ========================================================================
-Apparel, styles & cosmetics  (86)
+Apparel, styles & cosmetics  (88)
 ========================================================================
   - [LM] Cowboy Hats Bloatended
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3688414599
@@ -818,6 +818,8 @@ Apparel, styles & cosmetics  (86)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2893316224
   - Banana Suit (Continued)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3364370362
+  - Big and Small Furniture - Giant Bed Styles
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3845869507
   - Bread Mo's Valentine's Day apparel
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3295274246
   - Cannibal Pirates Style Expansion 1.6 (Temp)
@@ -864,6 +866,8 @@ Apparel, styles & cosmetics  (86)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3030158240
   - Lily-Style Pack
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3748934221
+  - Mechanoid Hive Style
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3844916996
   - Medieval Visible Pants Addon
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3707481634
   - More Mini-Horns
@@ -966,8 +970,6 @@ Apparel, styles & cosmetics  (86)
 ========================================================================
 Furniture, decor & props  (46)
 ========================================================================
-  - Workshop item 2792624577
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2792624577
   - [DHM]Wallpenmarker
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3707830801
   - [HRK] Medieval deathrest coffin
@@ -1056,6 +1058,8 @@ Furniture, decor & props  (46)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828
   - Whaleys Props
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3523190580
+  - Workshop item 2792624577
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2792624577
   - 哥特式吸血鬼家具--死眠棺材床 Gothicstyle Vampire Furniture--CoffinBedCanBeDeathRest
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3261636943
 
@@ -1082,7 +1086,7 @@ Audio & music  (9)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3630774109
 
 ========================================================================
-Patches & compatibility  (25)
+Patches & compatibility  (26)
 ========================================================================
   - 1trickPwnyta's Anomaly Patch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3242000764
@@ -1122,6 +1126,8 @@ Patches & compatibility  (25)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3734917610
   - Roo's Minotaur - Fur Leg Patch
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3759286934
+  - Scattered Stones - Adaptive Storage Fix
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3845579824
   - Signs and Comments Fixed Fixed
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3801844648
   - Structure Replacement Patches
@@ -1140,6 +1146,8 @@ Vanilla Expanded  (142)
 ========================================================================
   - [1001] Unofficial Vanilla Outposts Expanded Expanded: Trading (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2889112010
+  - [CF] VRE: Android Auto Swap Reactor
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3363722315
   - Better autocasting for Vanilla Psycasts Expanded
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3199585285
   - Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads
@@ -1420,8 +1428,6 @@ Vanilla Expanded  (142)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3785184597
   - VRE Lycanthrope Chest Fur as Body Attachment
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3779356473
-  - VRE: Android Auto Swap Reactor
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3363722315
 
 ========================================================================
 Alpha series  (15)
@@ -1460,8 +1466,6 @@ Alpha series  (15)
 ========================================================================
 Content & overhauls  (53)
 ========================================================================
-  - Workshop item 2545774148
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2545774148
   - Altered Carbon 2: ReSleeved
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2196278117
   - Atelier (Continued)
@@ -1566,14 +1570,12 @@ Content & overhauls  (53)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3324340437
   - War Crimes Expanded 2 Core (Updated)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3032870787
+  - Workshop item 2545774148
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2545774148
 
 ========================================================================
 Animals  (47)
 ========================================================================
-  - Workshop item 3775906812
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3775906812
-  - Skunks - Continued
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798549519
   - [AP] Hunting Meme 1.6 (Temp)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535691822
   - [EN] Unagi Animal Mod Big Pom English Translation
@@ -1656,20 +1658,22 @@ Animals  (47)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2846919540
   - Sit! - Simple Pet Stay
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3787205154
+  - Skunks - Continued
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798549519
   - Style Revised - Animalist
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2588631651
   - Turrets Shoot Hunting Predators
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3221646589
   - UNAGI Animal MOD ビッグポメ
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3289658674
+  - Workshop item 3775906812
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3775906812
   - zone dryads
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543801460
 
 ========================================================================
 Combat, weapons & raids  (44)
 ========================================================================
-  - Configurable Dynamic Weapon Cooldown
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3611982780
   - [1.6] CAI 5000 - Advanced AI + Fog Of War (continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803
   - [1.6] HALO: Rimworld Psychic Pulse Armory (Continued)
@@ -1690,6 +1694,8 @@ Combat, weapons & raids  (44)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2556397158
   - Coilguns Addon
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3788730287
+  - Configurable Dynamic Weapon Cooldown
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3611982780
   - Defensive Positions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=761219125
   - Dire Raids (Continued)
@@ -1904,14 +1910,6 @@ Building, production & storage  (70)
 ========================================================================
 Medical, needs & hygiene  (34)
 ========================================================================
-  - Bodyparts Rot
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2164584341
-  - Workshop item 3309016770
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309016770
-  - I Miss My Limbs (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3680510302
-  - Better Vomit - Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550391
   - [DSGT] Nurse Job
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1820501433
   - [FM] DBH Addon: Expanded Pack
@@ -1920,6 +1918,10 @@ Medical, needs & hygiene  (34)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535716415
   - Bed Rest For Food Poisoning
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2567901366
+  - Better Vomit - Continued
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550391
+  - Bodyparts Rot
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2164584341
   - Charmweaver: Pregnancy Precepts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228086397
   - Deathrest Pauses Biological Age
@@ -1942,6 +1944,8 @@ Medical, needs & hygiene  (34)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2952321484
   - Hospitality: Vending machines
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3014885065
+  - I Miss My Limbs (Continued)
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3680510302
   - IVF Equality
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2922603310
   - Limitless Deathrest
@@ -1972,12 +1976,12 @@ Medical, needs & hygiene  (34)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2806248695
   - Wall Vitals Monitor (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3283745385
+  - Workshop item 3309016770
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309016770
 
 ========================================================================
 Genes, xenotypes & races  (68)
 ========================================================================
-  - Workshop item 3628433732
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628433732
   - [CF] VRE - Sanguophage Better Parts
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
   - Alien Head Gene
@@ -2106,6 +2110,8 @@ Genes, xenotypes & races  (68)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3031713201
   - Trumpet Voice Gene
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3616823452
+  - Workshop item 3628433732
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628433732
   - Xenotype Descriptions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3832924427
   - Xenotype Pawn Preview
@@ -2218,8 +2224,6 @@ Ideology & social  (49)
 ========================================================================
 World, biomes, factions & travel  (57)
 ========================================================================
-  - Workshop item 3226502149
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3226502149
   - [FSF] Better Pawn Lending Quest
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2551381293
   - [TW1.6]幻彩林地 Rainbow forest
@@ -2328,6 +2332,8 @@ World, biomes, factions & travel  (57)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1541408076
   - Winter Taiga Biome 2
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3666855302
+  - Workshop item 3226502149
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3226502149
   - World Map Enhanced (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3599967849
   - Yayo's Caravan (Continued)
@@ -2438,8 +2444,6 @@ Research, storytellers & progression  (49)
 ========================================================================
 Vehicles, gravships & mechs  (37)
 ========================================================================
-  - Vehicle Framework - All Vehicles Renamable
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3015087560
   - Always Position Gravship on Landing
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3738322550
   - Any Pawn Can Repair Mechs
@@ -2510,20 +2514,14 @@ Vehicles, gravships & mechs  (37)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3438366909
   - Utility Vehicle
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3627439568
+  - Vehicle Framework - All Vehicles Renamable
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3015087560
   - Vehicles at Work
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835520732
 
 ========================================================================
 Gameplay tweaks  (339)
 ========================================================================
-  - Workshop item 3712465624
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3712465624
-  - Workshop item 3778487830
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3778487830
-  - StarFix - Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550797
-  - Workshop item 3801431089
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3801431089
   - [CF] VRE - Lycanthrope Better Parts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
   - [CF] VRE - Saurid Better Head Parts
@@ -2950,7 +2948,7 @@ Gameplay tweaks  (339)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3701471570
   - Penitent Specialist
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3756595684
-  - Perishable (and More)
+  - Perishable
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2294597530
   - Permanent Enemies Never Flee
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2469532299
@@ -3039,7 +3037,7 @@ Gameplay tweaks  (339)
   - Scanning Thoughts
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2899212140
   - Scattered Stones 1.7
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528503211
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528503211
   - Schedule Everything!
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3486341728
   - Security Clearance
@@ -3082,6 +3080,8 @@ Gameplay tweaks  (339)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3833016652
   - Standing Cryptopods
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2765538832
+  - StarFix - Continued
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550797
   - Stoneborn - Delights
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3106413957
   - Stranger In Black Techlevel
@@ -3184,6 +3184,12 @@ Gameplay tweaks  (339)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3654677201
   - Work History
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3727287885
+  - Workshop item 3712465624
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3712465624
+  - Workshop item 3778487830
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3778487830
+  - Workshop item 3801431089
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3801431089
   - Writhing Tree
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3678181731
   - WTL Odyssey Quest Filter

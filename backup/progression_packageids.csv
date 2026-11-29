@@ -15,6 +15,7 @@ title,workshop_id,packageId,collection_core,collection_content,collection_cosmet
 [CF] VRE - Lycanthrope Better Parts,3578135470,cf.lycanthrope,0,1,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
 [CF] VRE - Sanguophage Better Parts,3165181669,vres.betterparts,1,0,0,"Genes, xenotypes & races",https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
 [CF] VRE - Saurid Better Head Parts,3539916610,cf.vresaurid,0,1,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3539916610
+[CF] VRE: Android Auto Swap Reactor,3363722315,autoswap.reactor,0,1,0,Vanilla Expanded,https://steamcommunity.com/sharedfiles/filedetails/?id=3363722315
 [CM] Ideology DLC Texture Upscale,2603637629,cm.ideology.upscaled,1,0,0,Textures & retextures,https://steamcommunity.com/sharedfiles/filedetails/?id=2603637629
 [CNEIO] More Reasonable Mortars,3586669021,cn.morereasonablemortars,1,0,0,"Combat, weapons & raids",https://steamcommunity.com/sharedfiles/filedetails/?id=3586669021
 [DG]More Door Variants,3832293718,local.moredoorvariants,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3832293718
@@ -234,6 +235,7 @@ BetterInspectCard,3538143191,tk421storm.betterinspectcard,1,0,0,UI & information
 BetterWeight,2221387317,archiev.betterweight,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2221387317
 Big and Small - Framework,2925432336,redmattis.betterprerequisites,1,0,0,Frameworks & libraries,https://steamcommunity.com/sharedfiles/filedetails/?id=2925432336
 Big and Small Furniture,3024478368,redmattis.bsfurniture,0,1,0,"Furniture, decor & props",https://steamcommunity.com/sharedfiles/filedetails/?id=3024478368
+Big and Small Furniture - Giant Bed Styles,3845869507,,0,1,0,"Apparel, styles & cosmetics",https://steamcommunity.com/sharedfiles/filedetails/?id=3845869507
 Big and Small Furniture - More Medieval Overhaul Beds,3808891681,danzinagri.bsfurnituremogiantbeds,0,1,0,"Building, production & storage",https://steamcommunity.com/sharedfiles/filedetails/?id=3808891681
 Big Bed Buff,3201556342,amch.bigbedbuff,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3201556342
 Big Graves and Sarcophaguses,3304095842,wanzi.biggraves,0,1,0,"Furniture, decor & props",https://steamcommunity.com/sharedfiles/filedetails/?id=3304095842
@@ -721,6 +723,7 @@ Mech Recharger Standby Mode,2879340506,heremeus.mechrechargerstandby,1,0,0,"Vehi
 Mech Work Tab,3268299107,spacemoth.mechtab,1,0,0,UI & information,https://steamcommunity.com/sharedfiles/filedetails/?id=3268299107
 Mechanitor Encounters,3417287863,makinglovetomy.warqueenmechwife.allnightlong,0,1,0,"Vehicles, gravships & mechs",https://steamcommunity.com/sharedfiles/filedetails/?id=3417287863
 Mechanoid Cluster Retexture,3523231836,happycam.conditioncauserretexture,1,0,0,Textures & retextures,https://steamcommunity.com/sharedfiles/filedetails/?id=3523231836
+Mechanoid Hive Style,3844916996,,0,0,1,"Apparel, styles & cosmetics",https://steamcommunity.com/sharedfiles/filedetails/?id=3844916996
 Mechanoid Invaders,3418853181,el.invmech,0,1,0,"Vehicles, gravships & mechs",https://steamcommunity.com/sharedfiles/filedetails/?id=3418853181
 Mechanoid Skins: Curvaceous,3708199539,kas.mechanoidskins.curvaceous,0,0,1,Textures & retextures,https://steamcommunity.com/sharedfiles/filedetails/?id=3708199539
 Mechanoid Skins: Kraltech Industries,3732548089,veltaris.mechanoidskins.kraltech,0,0,1,Textures & retextures,https://steamcommunity.com/sharedfiles/filedetails/?id=3732548089
@@ -877,7 +880,7 @@ Panning For Gold Ore Patch,3836445267,digzol.panningforgoldorepatch,0,1,0,Patche
 Parka Retexture,2984307648,tied.parkaretex,1,0,0,Textures & retextures,https://steamcommunity.com/sharedfiles/filedetails/?id=2984307648
 Party Your F****** Ass Off (Continued),3656819555,mlie.partyyourfassoff,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3656819555
 PATCHED 1.7 Call Trade Ships,3513064727,wecardo.calltradeships,1,0,0,Patches & compatibility,https://steamcommunity.com/sharedfiles/filedetails/?id=3513064727
-Path Avoid (1.6 Rebuild),3779284077,simeyo.pathavoid,1,0,0,Quality of life,https://steamcommunity.com/sharedfiles/filedetails/?id=3779284077
+Path Avoid (1.6/1.7),3779284077,simeyo.pathavoid,1,0,0,Quality of life,https://steamcommunity.com/sharedfiles/filedetails/?id=3779284077
 Pause other settlements simulation,3526657761,esvn.pauseothersettlementssimulation,1,0,0,"World, biomes, factions & travel",https://steamcommunity.com/sharedfiles/filedetails/?id=3526657761
 Pawn Editor Forked,3667931113,segaswolf.pawneditor.fork,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3667931113
 Pawn Name Variety (Continued),3548290568,mlie.pawnnamevariety,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3548290568
@@ -892,7 +895,7 @@ Perfect Placement,3628576625,remi.perfectplacement,1,0,0,Quality of life,https:/
 Performance - Slower Pawn Tick Rate,3524116050,arkymn.slowerpawntickrate,1,0,0,Performance & tools,https://steamcommunity.com/sharedfiles/filedetails/?id=3524116050
 Performance Esmolas,3676343434,arkymn.performanceesmolas,1,0,0,Performance & tools,https://steamcommunity.com/sharedfiles/filedetails/?id=3676343434
 Performance Optimizer,2664723367,taranchuk.performanceoptimizer,1,0,0,Performance & tools,https://steamcommunity.com/sharedfiles/filedetails/?id=2664723367
-Perishable (and More),2294597530,wtfomgjohnny.perishable,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2294597530
+Perishable,2294597530,wtfomgjohnny.perishable,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2294597530
 Permanent Enemies Never Flee,2469532299,mlie.permanentenemiesneverflee,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2469532299
 Permits: Re-Examined,3521089734,smxrez.permitsreexamined,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3521089734
 Persistent Precepts,2944765939,alleykat.persistentprecepts,1,0,0,Ideology & social,https://steamcommunity.com/sharedfiles/filedetails/?id=2944765939
@@ -1097,7 +1100,8 @@ Save Storyteller Settings,3744418945,vc.savestorytellersettings,1,0,0,"Research,
 Save Thing As Image,2930015327,mlie.savethingasimage,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2930015327
 Say That Again,2776179693,saythatagain.1trickpwnyta,1,0,0,"Apparel, styles & cosmetics",https://steamcommunity.com/sharedfiles/filedetails/?id=2776179693
 Scanning Thoughts,2899212140,leto.scanningthoughts,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2899212140
-Scattered Stones 1.7,3528503211,owlchemist.scatteredstones,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3528503211
+Scattered Stones - Adaptive Storage Fix,3845579824,,0,0,1,Patches & compatibility,https://steamcommunity.com/sharedfiles/filedetails/?id=3845579824
+Scattered Stones 1.7,3528503211,owlchemist.scatteredstones,0,0,1,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=3528503211
 Scenario Backstory,3637859256,blackfranky.rsb,1,0,0,"World, biomes, factions & travel",https://steamcommunity.com/sharedfiles/filedetails/?id=3637859256
 Scenario Editor UI Overhaul,3547456746,dev.soeur.scenarioeditoruioverhaul,1,0,0,UI & information,https://steamcommunity.com/sharedfiles/filedetails/?id=3547456746
 Scenario Searchbars [1.6],3579415129,nimrag.scenariosearchbar,1,0,0,UI & information,https://steamcommunity.com/sharedfiles/filedetails/?id=3579415129
@@ -1483,7 +1487,6 @@ VPE - Pyromancer,3785184597,vpe.pyromancer.sentinel,0,1,0,Vanilla Expanded,https
 VPE - Sentinel Framework,3724841120,vpe.framework.sentinel,0,1,0,Frameworks & libraries,https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120
 VPE Shrunk Psycast Tooltip Fix,3795310579,kiefy.vpeshrinktooltipfix,1,0,0,Performance & tools,https://steamcommunity.com/sharedfiles/filedetails/?id=3795310579
 VRE Lycanthrope Chest Fur as Body Attachment,3779356473,danzinagri.lycanchestfurattachment,0,1,0,Vanilla Expanded,https://steamcommunity.com/sharedfiles/filedetails/?id=3779356473
-VRE: Android Auto Swap Reactor,3363722315,autoswap.reactor,0,1,0,Vanilla Expanded,https://steamcommunity.com/sharedfiles/filedetails/?id=3363722315
 Wall Televisions,3582096423,xercaine.walltelevisions,0,1,0,"Building, production & storage",https://steamcommunity.com/sharedfiles/filedetails/?id=3582096423
 Wall Vitals Monitor (Continued),3283745385,zal.wallvitalsmonitor,0,1,0,"Medical, needs & hygiene",https://steamcommunity.com/sharedfiles/filedetails/?id=3283745385
 Wander Joiner Plus,2177016016,ogliss.wanderjoinsplus,1,0,0,Gameplay tweaks,https://steamcommunity.com/sharedfiles/filedetails/?id=2177016016

@@ -8,30 +8,28 @@ Unofficial tools for Progression, ProgressionLESS, and Genesis: offline research
 
 [Site patch notes](CHANGELOG.md)
 
-**Steam snapshot date: 24 November 2026**
+**Steam snapshot date: 29 November 2026**
 
-**Known packageIds: 1548 of 1551**
+**Known packageIds: 1548 of 1554**
 
-**Unique mods: 1551** — Core 901 · Content 448 · Cosmetics 202 (3 collection pages omitted from the item list)
+**Unique mods: 1554** — Core 900 · Content 449 · Cosmetics 205 (3 collection pages omitted from the item list)
 
 This is an unofficial helper, not an official Progression site. Categories are inferred from titles and which collection an item sits in.
 
 ## This snapshot vs previous catalog
 
-### Added (7)
-- [LFS] UI Rethemed - Work — 3835296643
-- Nurgle Slug Herald — 3840648231
-- Hemophage Warcasket — 3844425399
-- Soviet Ideology Style — 3843473937
-- Resource Readout+ — 3844147232
-- Styles Pack for VFE Classical (Fan Mod) — 3840619132
-- HYRAX — 3844020959
+### Added (3)
+- Scattered Stones - Adaptive Storage Fix — 3845579824
+- Mechanoid Hive Style — 3844916996
+- Big and Small Furniture - Giant Bed Styles — 3845869507
 
-### Removed (1)
-- Sleek Work Priorities — 3764537806
+### Removed (0)
+- None
 
-### Renamed (1)
-- Fog Color Changer → Dynamic Fog Color — 3492647454
+### Renamed (3)
+- Path Avoid (1.6 Rebuild) → Path Avoid (1.6/1.7) — 3779284077
+- Perishable (and More) → Perishable — 2294597530
+- VRE: Android Auto Swap Reactor → [CF] VRE: Android Auto Swap Reactor — 3363722315
 
 ### Newly unavailable (0)
 - None
