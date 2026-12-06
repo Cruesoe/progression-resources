@@ -1,5 +1,5 @@
 The Progression — categorized catalog
-Steam snapshot: 29 November 2026
+Steam snapshot: 6 December 2026
 
 ========================================================================
 Frameworks & libraries  (31)
@@ -9,7 +9,7 @@ Frameworks & libraries  (31)
   - Adaptive Storage Framework
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3033901359
   - Alien Worlds Framework
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626210061
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626210061
   - ATH's Styleable Framework
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3016405872
   - Big and Small - Framework
@@ -59,21 +59,23 @@ Frameworks & libraries  (31)
   - Vehicle Interior Framework
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3184281714
   - Vehicle Map Framework
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333
   - Visual Progression Framework
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834891951
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834891951
   - VPE - Sentinel Framework
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724841120
   - XML Extensions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
 ========================================================================
-Performance & tools  (29)
+Performance & tools  (30)
 ========================================================================
   - [1.5-1.6] Custom Xenotype Exporter Tool
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3254345251
   - [DR] Save Without Restart
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3599419929
+  - [LFS] UI Rethemed - Loading Screen
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850563963
   - Architect Menu Optimizer
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3697920753
   - Copy Mod-ID to Clipboard
@@ -92,7 +94,7 @@ Performance & tools  (29)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557
   - Loading Screen Repository
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3567860027
-  - Mid-Save-Saver Continued
+  - Mid-saver Saver
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3261311100
   - Missile Girl - Performance Mod
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3712928623
@@ -130,7 +132,7 @@ Performance & tools  (29)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3744475229
 
 ========================================================================
-UI & information  (119)
+UI & information  (112)
 ========================================================================
   - [DR] Build Outline（占地描边）
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3796610291
@@ -140,6 +142,8 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3830054994
   - [LFS] UI Rethemed - Colonist Card
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3828206639
+  - [LFS] UI Rethemed - Colonist Portrait
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3847790828
   - [LFS] UI Rethemed - Core
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3832843406
   - [LFS] UI Rethemed - Factions
@@ -148,6 +152,10 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3830774158
   - [LFS] UI Rethemed - Ideology
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834172773
+  - [LFS] UI Rethemed - Info Card
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3843294270
+  - [LFS] UI Rethemed - Inspector Tabs
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3825029855
   - [LFS] UI Rethemed - Main Bar
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3826865706
   - [LFS] UI Rethemed - Notifications
@@ -156,16 +164,14 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3829391880
   - [LFS] UI Rethemed - Relationships
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3840876824
+  - [LFS] UI Rethemed - Schedule
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3844746798
   - [LFS] UI Rethemed - Wildlife
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3828731834
   - [LFS] UI Rethemed - Work
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835296643
-  - [LTO] Colony Groups
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2345493945
   - [UI-Overhaul] PrettyUI
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3661802609
-  - Alternate Research Projects
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3332424173
   - Anomaly Research Asteroid
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3527726648
   - Architect Icons
@@ -183,15 +189,9 @@ UI & information  (119)
   - Better Records Tab (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2359778562
   - Better Scroll Bars
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3579237751
-  - BetterInfoCard
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2890920739
-  - BetterInspectCard
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538143191
-  - Bio Tab+
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3781978940
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3579237751
   - Bionic icons
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1677616980
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1677616980
   - Bradson's Main Button Icons (Forked + Expanded)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201
   - Cherry Picker
@@ -200,12 +200,6 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3781285156
   - Chorded Keybinds
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3660259520
-  - Chronos Pointer - Schedule Menu Enhancement
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3408065390
-  - Colonist Bar Dividers
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3749216803
-  - Colored Categories
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3323569935
   - Cooler Orientation Alert
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3755450701
   - Davai's Sorted Categories
@@ -254,8 +248,6 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3748548815
   - Modern Psycasts UI
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3745137736
-  - Modern Social Tab
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3740700588
   - Mutator and Landmark Defs for Cherry Picker
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3773922864
   - Nice Bill Tab
@@ -264,8 +256,6 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311
   - Nice Health Tab
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902
-  - Nice Inventory Tab
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3609897594
   - Nice Plants Menu
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3685058533
   - No Hemogen Farm Medical Alert
@@ -340,8 +330,8 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3678214467
   - Sleek Research Tab
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3752835712
-  - Sleek Work Schedule Tab
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3742689571
+  - Stash Search
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3843116764
   - Stuff on Tables Forked
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3289533061
   - Style Tooltip Columns
@@ -362,8 +352,6 @@ UI & information  (119)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2873494547
   - Triumphant Research
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3647618250
-  - Useful Marks in Colony Groups
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3720856279
   - WealthList 1.5 From VUIE
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3246503293
   - What's for sale?
@@ -483,149 +471,149 @@ Textures & retextures  (74)
   - [AV] Mechanoid Skins
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3667667489
   - [CF] Anomaly Upscaled 2x
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538584455
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538584455
   - [CF] Better Looking Plants
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3167083455
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3167083455
   - [CF] Odyssey Upscaled 2x
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535506453
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535506453
   - [CM] Ideology DLC Texture Upscale
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2603637629
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2603637629
   - [LM] LusTech Vanilla Weapons Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3602372541
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3602372541
   - [Mk] Mako's Animal Cages Retexture - Doors Closed
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3520803100
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3520803100
   - [sbz] BioReactor Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2618249368
   - [sbz] EPOE Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2616058883
   - [sbz] Human Power Generator Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2635855505
   - [sbz] WVC - Work Modes Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2913464579
   - [TW1.7]雪人贴图重置 Retexture~Snow man
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3482433222
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3482433222
   - Alpha Animals Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920418046
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920418046
   - Alpha Genes - Forsaken Gear Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3705620674
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3705620674
   - BallGames (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3725533396
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3725533396
   - Better Trees
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3539609975
   - Better Trees: More Djeeshka Like Textures
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543705507
   - Biotech Mechanoid Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3164022710
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3164022710
   - Blood Animations
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228047321
   - Blood-Tinted Wounds
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3762681120
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3762681120
   - Chemfuel Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3730861087
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3730861087
   - Chemfuel Retextured : For Medieval and Tribal
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3454176238
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3454176238
   - Clean Textures
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2865361569
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2865361569
   - Clean Textures - Less Grass
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3061095040
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3061095040
   - Comms Console Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3300746978
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3300746978
   - Consistent Textures
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3586064345
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3586064345
   - Dark Psychic Rituals: The Following (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3720400596
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3720400596
   - Disable Animated Marsh | Clean Textures - VTE, Regrowth Compatibility Patch
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526204611
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526204611
   - Drop FX
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2891225472
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2891225472
   - Dub's Paint Shop
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1579516669
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1579516669
   - Electric Igniter (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3726460837
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3726460837
   - Elk Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3611519781
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3611519781
   - Fire At Will Gizmo - Evolving Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3770020686
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3770020686
   - Gerrymon's Upscaled Vanilla Textures
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3276562906
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3276562906
   - HiTech Research Bench Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3136109297
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3136109297
   - Injury Texture Variety
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3561610873
   - Long Range Mineral Scanner Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3339757768
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3339757768
   - Manipulator Beam Emitter Retexture
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798109974
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798109974
   - Meat on a Stick (Retexture)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786054758
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786054758
   - Meat on a Stick - Expansion (Retexture)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786055464
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786055464
   - Mechanoid Cluster Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3523231836
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3523231836
   - Mechanoid Skins: Curvaceous
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3708199539
   - Mechanoid Skins: Kraltech Industries
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3732548089
   - More Vanilla Textures
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2707120862
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2707120862
   - Multi Analyzer Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3306133515
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3306133515
   - Pack Your Craw (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3785816610
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3785816610
   - Parka Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2984307648
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2984307648
   - Pilot Console Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528477422
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528477422
   - Research Papers Tech Levels (Retexture)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3759752068
   - Retextured! - RT Fuse
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2979449586
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2979449586
   - Revert Column Texture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3534066559
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3534066559
   - Rustic Meal Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3453364177
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3453364177
   - Simple Cape and Hood Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543386604
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543386604
   - Simple HD Bodies
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3236876098
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3236876098
   - Toymaker's Additional Outposts Retextured
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3020739638
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3020739638
   - Trader Ships Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3546078602
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3546078602
   - Trading Expanded Console Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3264088247
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3264088247
   - Turret Vanilla Retexture and Restyle
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2980467701
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2980467701
   - UI Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2978831421
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2978831421
   - Van's Retexture : Hemogen Vials 
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3453224032
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3453224032
   - Van's Retexture : Mechanitor
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2943977908
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2943977908
   - Van's Retexture : Melee Weapons
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2922441211
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2922441211
   - Van's Retexture : Organ jars
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3541295970
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3541295970
   - Vanilla + Wall Vitals Monitors Retexture
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3283859881
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3283859881
   - Vanilla Mechanoid Slag Chunks Retextured
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228786091
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228786091
   - Vanilla Textures Expanded
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324
   - VPE - Aeromancer (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724996100
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724996100
   - VPE - Anima (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3745672274
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3745672274
   - VPE - Deadlife (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3747342858
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3747342858
   - VPE - Geomancer (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3735124996
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3735124996
   - VPE - Gravcaster (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3736210217
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3736210217
   - VPE - Hydromancer (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724679401
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3724679401
   - VPE - Luminis (Retexture)
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721818780
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721818780
   - Workshop item 3809376831
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3809376831
 
@@ -637,9 +625,9 @@ Hair, bodies & animations  (77)
   - [NL] Facial Animation - WIP
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1635901197
   - [PL] Female Variant Clothing: For Fat Bodies
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3771446780
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3771446780
   - [PL] Pumpkin Female Body for Xenotypes
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786057800
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786057800
   - Absolute Legends: Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2195744587
   - Adjustments for Reel's Facial Animation Textures
@@ -675,7 +663,7 @@ Hair, bodies & animations  (77)
   - Facial Animation Performance Patch
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3790129900
   - Female Body Variants Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798082132
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798082132
   - Genetic Biotech for Facial Animation
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3501317537
   - Genetic Mods for Facial Animation
@@ -685,17 +673,17 @@ Hair, bodies & animations  (77)
   - Goliann Facial Animation
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3731047035
   - Graphic Chair Overhaul 2
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2982680251
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2982680251
   - Graying Hair
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2807132773
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2807132773
   - Hair Extensions
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2295386535
   - Hair Modding Plus (continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2947607004
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2947607004
   - Hard Times: Hair and Beards
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3092175321
   - Hat Hair Control
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3760821540
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3760821540
   - Korg facial animations
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3794287961
   - Liya's Boy Hair
@@ -709,7 +697,7 @@ Hair, bodies & animations  (77)
   - Molong facial animations
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789484706
   - Monochrome Impid Hairs
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3509800074
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3509800074
   - More and Retextured Head Shapes for VTE for Facial Animation
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3407049972
   - Morton's Body Hair (Not Tattoos)
@@ -761,13 +749,13 @@ Hair, bodies & animations  (77)
   - VA-11 Hall-A Jill Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3237918783
   - Vanilla Beards Retextured
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2777098392
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2777098392
   - Vanilla Beards Retextured + Stubbly Facial Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3292205371
   - Vanilla Hair Expanded
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256
   - Vanilla Hair Retextured
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2748834409
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2748834409
   - Vanilla Textures Expanded - [NL] Facial Animation
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2816938779
   - Won Hair Men Retextured
@@ -788,14 +776,16 @@ Hair, bodies & animations  (77)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2877292196
 
 ========================================================================
-Apparel, styles & cosmetics  (88)
+Apparel, styles & cosmetics  (90)
 ========================================================================
   - [LM] Cowboy Hats Bloatended
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3688414599
   - [LYN] HD Corporate and Hedonist Apparel
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3333314985
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3333314985
   - [Og] Immersive Filter
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3735827910
+  - [TW1.7]工业风格 Industrialism Style
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3676411167
   - [XND] Visible Pants
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2264108215
   - Amnabi's Flags (Continued)
@@ -803,13 +793,13 @@ Apparel, styles & cosmetics  (88)
   - Amorphous style pack
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3382499324
   - Apparel Painter
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3792795811
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3792795811
   - Apparel Policy Builder
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3761873351
   - Astronomy Style Pack
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3522312454
   - ATH's Retexture Female Apparel
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3145326932
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3145326932
   - ATH's style Gothic and Bloody Gothic
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3136210612
   - ATH's styles Norse 1.6 + Parka Fix (forked)
@@ -825,7 +815,7 @@ Apparel, styles & cosmetics  (88)
   - Cannibal Pirates Style Expansion 1.6 (Temp)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3539790957
   - Cat's Boots and Gloves
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552813398
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552813398
   - Cold Tactical Gun Styles
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3458282796
   - Crowns and Regalia
@@ -841,7 +831,7 @@ Apparel, styles & cosmetics  (88)
   - Extra Explosion Effects
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3066208882
   - Female Apparel Variants Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3799726535
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3799726535
   - FirmamentFX
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3781872865
   - Gerrymon's Cannibal Style
@@ -874,6 +864,8 @@ Apparel, styles & cosmetics  (88)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3151668881
   - Morphs Assorted: Tattoos
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2961314564
+  - Morton's Styles Frigid
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3847022757
   - Muzzle Flash
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2917732219
   - No Random Apparel on Ideology Edit
@@ -903,7 +895,7 @@ Apparel, styles & cosmetics  (88)
   - Restrict Undrawn Apparel
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3629753146
   - Retextured Apparel 1.5 (Apparel Textures only)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3233585231
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3233585231
   - Rimsenal Style Pack - Murica
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2824711444
   - Rimsenal Style Pack - Sophian
@@ -941,7 +933,7 @@ Apparel, styles & cosmetics  (88)
   - Tacticool Ops
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3560450391
   - Tastier Vanilla Clothes
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2808554143
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2808554143
   - Tattoo Face Scars
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3792233113
   - Tech Tattoos
@@ -973,7 +965,7 @@ Furniture, decor & props  (46)
   - [DHM]Wallpenmarker
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3707830801
   - [HRK] Medieval deathrest coffin
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2881104575
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2881104575
   - [JF] Royal Carpets
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2977701969
   - [MUS]哥特式吸血鬼家具 Gothicstyle Vampire Furniture
@@ -991,7 +983,7 @@ Furniture, decor & props  (46)
   - Alpha Props - Ship Parts
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3221222211
   - Animal Sarcophagus
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2876565401
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2876565401
   - Aquariums!
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3478462020
   - Architecture of the Rim (incl. corners)
@@ -1003,7 +995,7 @@ Furniture, decor & props  (46)
   - Bill Doors' Simple Signs
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2905097730
   - Chisel Statue
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3663096965
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3663096965
   - Clocks
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3050079733
   - Crypto Coffins | Fork by [ECC]
@@ -1053,7 +1045,7 @@ Furniture, decor & props  (46)
   - User Media Props
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3359330248
   - Van's Paintings
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2901656436
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2901656436
   - Victorian decorations
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2937276828
   - Whaleys Props
@@ -1064,29 +1056,33 @@ Furniture, decor & props  (46)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3261636943
 
 ========================================================================
-Audio & music  (9)
+Audio & music  (11)
 ========================================================================
   - Actually Vanilla Music Expansion
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2958708020
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2958708020
+  - Actually Vanilla Music Expansion 2
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850654299
   - Cat Hiss
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3523843973
   - Enhanced Vanilla Gun Sounds Revived
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3003419651
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3003419651
   - Footsteps
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3728675951
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3728675951
   - LiquidSFX
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3758773902
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3758773902
   - Music Manager (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3220120457
   - P-Music
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=725130005
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=725130005
   - Progression: Soundtrack
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3620726714
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3620726714
+  - UI Rethemed Notifications - Music Manager Integration
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3844912151
   - White Noise
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3630774109
 
 ========================================================================
-Patches & compatibility  (26)
+Patches & compatibility  (25)
 ========================================================================
   - 1trickPwnyta's Anomaly Patch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3242000764
@@ -1095,7 +1091,7 @@ Patches & compatibility  (26)
   - Alien Head Gene FA Patch
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3770971498
   - Belt Extractors - VFE Factory Patch
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3694555789
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3694555789
   - Compatibility On Hover
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2911939966
   - Compatibility Patch for Integrated Implants and Bionic Modularity
@@ -1110,8 +1106,6 @@ Patches & compatibility  (26)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789536584
   - Integrated Implants - EPOE Modular Compatibility
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3733014537
-  - Medieval Overhaul ReGrowth 2 Patch [DEPRECATED]
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3648522175
   - Medieval Overhaul Sleep Accelerator Patch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3337654864
   - Opulent Gold - Patches
@@ -1139,13 +1133,15 @@ Patches & compatibility  (26)
   - Visual XML Patches
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3570531169
   - VOE - Progression Mining Patch
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3634124647
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3634124647
 
 ========================================================================
-Vanilla Expanded  (142)
+Vanilla Expanded  (143)
 ========================================================================
   - [1001] Unofficial Vanilla Outposts Expanded Expanded: Trading (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2889112010
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2889112010
+  - [CF] VRE - Fungoid Better Head Parts
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3847678223
   - [CF] VRE: Android Auto Swap Reactor
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3363722315
   - Better autocasting for Vanilla Psycasts Expanded
@@ -1157,7 +1153,7 @@ Vanilla Expanded  (142)
   - Uranium Buffer Pipe Network (Formerly: VQE Generator - Pipe Network Compat)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3556398957
   - Vanilla Animal Voice Genes
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3639550391
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3639550391
   - Vanilla Animals Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948
   - Vanilla Animals Expanded — Endangered
@@ -1177,7 +1173,7 @@ Vanilla Expanded  (142)
   - Vanilla Arsenal
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3273371966
   - Vanilla Backgrounds Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2775017012
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2775017012
   - Vanilla Backstories Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2861806869
   - Vanilla Brewing Expanded
@@ -1185,7 +1181,7 @@ Vanilla Expanded  (142)
   - Vanilla Brewing Expanded - Coffees and Teas
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2275449762
   - Vanilla Chemfuel Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473
   - Vanilla Cooking Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519
   - Vanilla Cooking Expanded - Bakery
@@ -1199,7 +1195,7 @@ Vanilla Expanded  (142)
   - Vanilla Events Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742
   - Vanilla Expanded: Hero Backgrounds
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572
   - Vanilla Factions Expanded - Classical
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474
   - Vanilla Factions Expanded - Classical - No Auto Research
@@ -1211,7 +1207,7 @@ Vanilla Expanded  (142)
   - Vanilla Factions Expanded - Insectoids 2
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309003431
   - Vanilla Factions Expanded - Medieval 2
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3444347874
   - Vanilla Factions Expanded - Pirates
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948
   - Vanilla Factions Expanded - Settlers
@@ -1227,15 +1223,15 @@ Vanilla Expanded  (142)
   - Vanilla Food Variety Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3334272487
   - Vanilla Furniture Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143
   - Vanilla Furniture Expanded - Architect
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624
   - Vanilla Furniture Expanded - Art
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1968134023
   - Vanilla Furniture Expanded - Factory
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3686924415
   - Vanilla Furniture Expanded - Farming
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1957158779
   - Vanilla Furniture Expanded - Medical Module
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1718191613
   - Vanilla Furniture Expanded - Power
@@ -1257,7 +1253,7 @@ Vanilla Expanded  (142)
   - Vanilla Gravship Expanded - Chapter 1
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606
   - Vanilla Gravship Expanded - Chapter 2
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3799737423
   - Vanilla Helixien Gas Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2877699803
   - Vanilla Ideology Expanded - Dryads
@@ -1265,21 +1261,21 @@ Vanilla Expanded  (142)
   - Vanilla Ideology Expanded - Hats and Rags
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2567387768
   - Vanilla Ideology Expanded - Memes and Structures
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2636329500
   - Vanilla Ideology Expanded - Relics and Artifacts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2564895018
   - Vanilla Landmarks Expanded
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3656316229
   - Vanilla Nutrient Paste Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763
   - Vanilla Outposts Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2688941031
   - Vanilla Outposts Expanded: Additional Outposts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2873841790
   - Vanilla Outposts Expanded: Delivery Logistics
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3006726393
   - Vanilla Outposts Expanded: Land On Outposts
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3691989082
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3691989082
   - Vanilla Persona Weapons Expanded
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2826922787
   - Vanilla Plants Expanded
@@ -1297,7 +1293,7 @@ Vanilla Expanded  (142)
   - Vanilla Psycasts Expanded
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2842502659
   - Vanilla Psycasts Expanded - Hemosage
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2990596478
   - Vanilla Psycasts Expanded - Puppeteer
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3033779606
   - Vanilla Psycasts Expanded - Runesmith
@@ -1433,7 +1429,7 @@ Vanilla Expanded  (142)
 Alpha series  (15)
 ========================================================================
   - [Alpha] Anomaly Remix: Gray Pall
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3657090812
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3657090812
   - Alpha Animals
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856
   - Alpha Animals Patch for Outposts Mines
@@ -1451,7 +1447,7 @@ Alpha series  (15)
   - Alpha Genes Integrated
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538704272
   - Alpha Implants
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3275091331
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3275091331
   - Alpha Mechs
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2973169158
   - Alpha Memes
@@ -1589,7 +1585,7 @@ Animals  (47)
   - Animal Cages (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3416360282
   - Animal Traits System
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3652630316
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3652630316
   - AnimalHarvestingSpot (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1542765654
   - Animals are fun! (Continued)
@@ -1645,7 +1641,7 @@ Animals  (47)
   - Nuzzle Me
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3573691945
   - Odyssey Animal Voice Genes
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552053232
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552053232
   - Omnivore Animals
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3544122256
   - Penguin Expansion
@@ -1661,7 +1657,7 @@ Animals  (47)
   - Skunks - Continued
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798549519
   - Style Revised - Animalist
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2588631651
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2588631651
   - Turrets Shoot Hunting Predators
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3221646589
   - UNAGI Animal MOD ビッグポメ
@@ -1678,10 +1674,8 @@ Combat, weapons & raids  (44)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803
   - [1.6] HALO: Rimworld Psychic Pulse Armory (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3507626861
-  - [CNEIO] More Reasonable Mortars
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3586669021
   - [DR] Dream's Damage Indicators
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789796309
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789796309
   - [LM] LusTech Modern Camo Styles
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3489407179
   - [SR]Factional War (fork)
@@ -1709,7 +1703,7 @@ Combat, weapons & raids  (44)
   - Grenade Sacrifice
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3756541604
   - Gunplay
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2034896549
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2034896549
   - Holsters
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2610120706
   - Hussar Weapon Aptitude Remake
@@ -1721,7 +1715,9 @@ Combat, weapons & raids  (44)
   - Laser Weapons: Re-Examined
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3451325196
   - Layers: Capes and Armor
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3344566457
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3344566457
+  - More Reasonable Mortars
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3586669021
   - Mortar Accuracy
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1729446857
   - Phase Weaponry
@@ -1764,7 +1760,7 @@ Combat, weapons & raids  (44)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2730543694
 
 ========================================================================
-Building, production & storage  (70)
+Building, production & storage  (71)
 ========================================================================
   - [Og] Automatic Power Switch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3031634496
@@ -1777,17 +1773,17 @@ Building, production & storage  (70)
   - [sbz] Cryogenic Tank
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3517096449
   - [sbz] Fridge
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3486264784
   - [sbz] Gravship Storage
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3537905298
   - [sbz] Neat Storage
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474
   - Adaptive Primitive Storage
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3400037215
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3400037215
   - Advanced Moisture Pump (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2880970348
   - Appliances Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359
   - Beautiful Outdoors
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2011794898
   - Better Workbench Management
@@ -1799,7 +1795,7 @@ Building, production & storage  (70)
   - Blueprints Forked - 1.6
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3525001145
   - Boathouse Doors
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309340255
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309340255
   - Bulk Stonecutting (Forked)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2594241153
   - Cables and Plumbing - Spliced & Wyed
@@ -1825,7 +1821,7 @@ Building, production & storage  (70)
   - Floors Scale&Offset
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3759130720
   - Garage Doors Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3282003939
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3282003939
   - Give up your building (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2564783983
   - Helixien Gas Boiler
@@ -1833,7 +1829,7 @@ Building, production & storage  (70)
   - Helixien Gas Production
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2829208414
   - Hull Style: NANAME Walls
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543791340
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543791340
   - Human Power Generator Mod
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=1706030487
   - Linked Planters
@@ -1843,9 +1839,9 @@ Building, production & storage  (70)
   - Manipulator Beam Emitter
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3683998684
   - More Gravship Workbenches
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3714981583
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3714981583
   - No Factory Floor Requirement
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3687039048
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3687039048
   - Outland - More Floors
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2873199953
   - Outpost Manager
@@ -1871,9 +1867,9 @@ Building, production & storage  (70)
   - ReBuild: Doors and Corners
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980
   - Reduce Skipdoor Distortion Effects
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3111751800
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3111751800
   - Reel's Expanded Storage
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3237638097
   - Replace Stuff - Continued
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009
   - Safe Drug Policy Generator
@@ -1904,8 +1900,10 @@ Building, production & storage  (70)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3714090272
   - Wall Televisions
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3582096423
+  - Warehouse Storage
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3519963835
   - Worksites Expanded
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3687071198
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3687071198
 
 ========================================================================
 Medical, needs & hygiene  (34)
@@ -1913,13 +1911,13 @@ Medical, needs & hygiene  (34)
   - [DSGT] Nurse Job
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1820501433
   - [FM] DBH Addon: Expanded Pack
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3125246043
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3125246043
   - Bandage Wraps 1.6 (Fork)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535716415
   - Bed Rest For Food Poisoning
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2567901366
   - Better Vomit - Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550391
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550391
   - Bodyparts Rot
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2164584341
   - Charmweaver: Pregnancy Precepts
@@ -1983,7 +1981,7 @@ Medical, needs & hygiene  (34)
 Genes, xenotypes & races  (68)
 ========================================================================
   - [CF] VRE - Sanguophage Better Parts
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
   - Alien Head Gene
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3768829403
   - Archeankin - Phytokin
@@ -2039,7 +2037,7 @@ Genes, xenotypes & races  (68)
   - Geist Xenotype
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3564732214
   - Gene Bank Indicators
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3265067908
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3265067908
   - Gene Extractor Log
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3706000694
   - Gene Ledger
@@ -2077,7 +2075,7 @@ Genes, xenotypes & races  (68)
   - Molong Xenotype
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789407175
   - More Drug Genes
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3013604316
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3013604316
   - More Fire Resistance Genes
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3000564841
   - Offspring Inherit Xenogenes (Continued)
@@ -2085,7 +2083,7 @@ Genes, xenotypes & races  (68)
   - Prosthetic No Missing Body Parts (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2739055353
   - Psilocap Genes
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3617867097
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3617867097
   - Rim-Elves
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3028702598
   - Rim-Gnoblins
@@ -2145,7 +2143,7 @@ Ideology & social  (49)
   - Conservationist and Polluter - Mort's Ideologies: Memes and Precepts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2936965087
   - Cybranian - Ideology Virtues
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3459205505
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3459205505
   - Dark Psychic Rituals: The Following
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3596468709
   - Dismiss Beggars
@@ -2231,7 +2229,7 @@ World, biomes, factions & travel  (57)
   - [XND] Memorable Auroras (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2270039395
   - Alien Biome Remover
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628698653
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628698653
   - Alien Worlds - Arctic
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3626213617
   - Alien Worlds - Dreamworld
@@ -2247,7 +2245,7 @@ World, biomes, factions & travel  (57)
   - Alien Worlds - Toxic
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3627135618
   - Alien Worlds Sea Caravan Fix
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3631844098
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3631844098
   - Ancient urban ruins
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3316062206
   - Better Distress Signal
@@ -2275,7 +2273,7 @@ World, biomes, factions & travel  (57)
   - Gas Giant
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3786620127
   - Geological Landforms
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2773943594
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2773943594
   - Go Explore!
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1814100216
   - IceWorld: Ice Fishing
@@ -2307,12 +2305,12 @@ World, biomes, factions & travel  (57)
   - Reel's Insector Faction
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309022698
   - Rimworld: Soundscape Enhanced
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3276642170
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3276642170
   - Ruthless Faction Pursuit
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3621784437
   - Scenario Backstory
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3637859256
-  - Sensible Factions (Faction distributor)
+  - Sensible Factions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3531306011
   - Settlement Descriptions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2240524945
@@ -2335,7 +2333,7 @@ World, biomes, factions & travel  (57)
   - Workshop item 3226502149
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3226502149
   - World Map Enhanced (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3599967849
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3599967849
   - Yayo's Caravan (Continued)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2886919774
 
@@ -2375,7 +2373,7 @@ Research, storytellers & progression  (49)
   - Progression: Education
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3590863552
   - Progression: Factories
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3690565613
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3690565613
   - Progression: Genetics
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3239506998
   - Progression: Gravship
@@ -2413,9 +2411,9 @@ Research, storytellers & progression  (49)
   - Progression: Water
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3841674396
   - Progression: Worlds
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3534993993
   - Romina Ready - Progression Storytellers
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3736785369
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3736785369
   - Save Storyteller Settings
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3744418945
   - Theming for Progression Modpack
@@ -2425,13 +2423,13 @@ Research, storytellers & progression  (49)
   - Victor Veto - Progression Storytellers
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3745138223
   - Visual Progression: Chemfuel
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3837997724
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3837997724
   - Visual Progression: Meals
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834892583
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834892583
   - Visual Progression: Van's Hemogen Vials
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3836592165
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3836592165
   - Visual Progression: Van's Organ Jars
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3838085030
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3838085030
   - World Tech Level
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3414187030
   - Yaoma Storytellers - Deathless Daji
@@ -2442,7 +2440,7 @@ Research, storytellers & progression  (49)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3403972335
 
 ========================================================================
-Vehicles, gravships & mechs  (37)
+Vehicles, gravships & mechs  (38)
 ========================================================================
   - Always Position Gravship on Landing
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3738322550
@@ -2512,6 +2510,8 @@ Vehicles, gravships & mechs  (37)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3246748490
   - Technical map Vehicles
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3438366909
+  - Titan Vehicles (Continued)
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3837999796
   - Utility Vehicle
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3627439568
   - Vehicle Framework - All Vehicles Renamable
@@ -2520,14 +2520,14 @@ Vehicles, gravships & mechs  (37)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835520732
 
 ========================================================================
-Gameplay tweaks  (339)
+Gameplay tweaks  (340)
 ========================================================================
   - [CF] VRE - Lycanthrope Better Parts
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
   - [CF] VRE - Saurid Better Head Parts
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3539916610
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3539916610
   - [DG]More Door Variants
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3832293718
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3832293718
   - [DHM]MyDogsHouse
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3490848177
   - [DR] Where's My Treasure
@@ -2541,7 +2541,7 @@ Gameplay tweaks  (339)
   - AASB2: Underground Ore x3
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834396059
   - Additional Hero Backgrounds
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3692484664
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3692484664
   - Against All Odds [v2.0] [1.6]
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552336221
   - All Ideoligions Are Fluid
@@ -2549,7 +2549,7 @@ Gameplay tweaks  (339)
   - Allies are Helpful
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3534920369
   - Ambience Core
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835975372
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835975372
   - Ambiguous Anomaly
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3266425876
   - Ammo Readout
@@ -2565,7 +2565,7 @@ Gameplay tweaks  (339)
   - Astrofuel gear
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3703688092
   - ATH's Ideo Colors Pallette
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3069754400
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3069754400
   - Auto Mod Config (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3586136174
   - Automatic Foraging
@@ -2617,7 +2617,7 @@ Gameplay tweaks  (339)
   - Chill the Fork Out
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3523235444
   - Chimera Creation (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3615540204
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3615540204
   - Cleaning Speed
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2748222814
   - Colony Epitaph
@@ -2646,8 +2646,10 @@ Gameplay tweaks  (339)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1575458517
   - Cultural names: Stellic
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3161247581
+  - Cute Chicks and Hatchlings
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3849284863
   - Cuter Biotech Cat/Dog Ear Replacer
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2878864038
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2878864038
   - Cybranian - Anomaly Lich
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721499873
   - Death Acidifiest
@@ -2657,7 +2659,7 @@ Gameplay tweaks  (339)
   - Deconstruct First
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1567338829
   - Deep Pills
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3758899296
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3758899296
   - Dependency Overdose Fix
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3421951605
   - Die for me (Continued)
@@ -2667,15 +2669,15 @@ Gameplay tweaks  (339)
   - Ding On Game Loaded
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2425530959
   - DLG. Mutations behind ][ Mutated limbs grow from the back ][ off the back ][ Anomaly redalgamored
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3637525997
-  - Don‘t Swim in Marsh
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3637525997
+  - Dont Swim in Marsh
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3648932221
   - Door Direction
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3814657467
   - Draw From Center
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3553713342
   - Draw It
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3658946017
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3658946017
   - Dress a Corpse
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3663042682
   - Dynamic Fog Color
@@ -2691,7 +2693,7 @@ Gameplay tweaks  (339)
   - Engine Industries
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3009527756
   - Enhanced of Vanilla - Flaks and Plates
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526444119
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526444119
   - Enhanced Vat Learning
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3551263267
   - Erin's Great Pyrenean Mountain Dogs
@@ -2701,7 +2703,7 @@ Gameplay tweaks  (339)
   - Extinguisher Drone
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3555852714
   - Face Down
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2589144866
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2589144866
   - Fahrenheit and Celsius
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=937759575
   - Fast Author Confirm (Continued)
@@ -2752,12 +2754,14 @@ Gameplay tweaks  (339)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3417891982
   - Hard Vacuum
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3530415332
+  - Hatshots
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3848833161
   - HE-Chevrolet Tahoe '07
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3430904230
   - HE-Ford B700 Bus '87
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3281446276
   - HEAVY Snow
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2912575354
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2912575354
   - Helixien Gas Brazier
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2770815124
   - Help me build
@@ -2783,7 +2787,7 @@ Gameplay tweaks  (339)
   - Ignorance Is Bliss
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2554423472
   - Immersive Opening
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3698099797
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3698099797
   - Impassable Containment Structures
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3222738861
   - Improved Need Indicator
@@ -2827,7 +2831,7 @@ Gameplay tweaks  (339)
   - Last Visited (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3507014727
   - Leaf Skirt
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3423798414
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3423798414
   - Legendary Boss
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538894636
   - LEVIATHANS: HIVE LORD
@@ -2911,7 +2915,7 @@ Gameplay tweaks  (339)
   - Not My Fault
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2870045856
   - Not Overhead Meal
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2986525461
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2986525461
   - Nudge Me - Pathfinding Fix
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3665657945
   - Nurgle Slug Herald
@@ -2924,14 +2928,12 @@ Gameplay tweaks  (339)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3138887051
   - Overlord Warcasket
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3841078351
-  - Oxygen Detector
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3587621326
   - Pacing Manager
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3613142246
   - Pack Your Craw
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3785541749
   - Paintable Spots & Objects
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2902039321
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2902039321
   - Party Your F****** Ass Off (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3656819555
   - Pawn Editor Forked
@@ -2957,9 +2959,9 @@ Gameplay tweaks  (339)
   - Perspective Shift
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3686618980
   - Perspective: Eaves (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3346964576
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3346964576
   - Perspective: Paths Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3280637253
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3280637253
   - Pillar Planner
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3768069893
   - PlatformStudyToggle
@@ -2969,7 +2971,7 @@ Gameplay tweaks  (339)
   - PocketMap Architect Fix
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3386472432
   - Pointed Elf Ears Refined
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2886966525
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2886966525
   - Priority Treatment Ressurected
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3009738919
   - Prison Commons (Continued)
@@ -2985,11 +2987,11 @@ Gameplay tweaks  (339)
   - Random Start
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3257028947
   - Realistic Darkness (Light)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1555355332
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1555355332
   - Realistic Rooms Rewritten
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2558042766
   - Reese's Dirtmole Glowup
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3587761388
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3587761388
   - ReGrowth: Boiling
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2981924439
   - Remove Colonies Limit
@@ -3054,6 +3056,8 @@ Gameplay tweaks  (339)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3814428597
   - Shoo! (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3550216763
+  - Show Me Gif
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3847973873
   - Simple Additions: Starfire Boss
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3656792230
   - Simple Leadership
@@ -3071,29 +3075,29 @@ Gameplay tweaks  (339)
   - Smooth Terrain
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3502765685
   - Soil Contrast
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1561838700
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1561838700
   - Spawn Mod Content
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2922590693
   - Spectacular Skullspike
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2963460063
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2963460063
   - SQUISHY Ranged
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3833016652
   - Standing Cryptopods
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2765538832
   - StarFix - Continued
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550797
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550797
   - Stoneborn - Delights
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3106413957
   - Stranger In Black Techlevel
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3428237149
   - Style Merging
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3673644556
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3673644556
   - Stylish Dialogs
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3827006806
   - Surveillance Shift
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3819508584
   - T's Seal the Spirits : Tribal Anomaly
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228158975
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228158975
   - Take Drugs Together
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3651575369
   - TakeCover
@@ -3111,7 +3115,7 @@ Gameplay tweaks  (339)
   - Thick Roof Miner Temp
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3672142760
   - Thunderstorm
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3278460897
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3278460897
   - Time Since Save
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3842457773
   - Titles For Me
@@ -3134,8 +3138,6 @@ Gameplay tweaks  (339)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3757554739
   - True Non-Senescence
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3547377353
-  - True RPG Inventory
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3744201621
   - TV is Educational
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2921021769
   - Ugh You Got Me
@@ -3163,15 +3165,17 @@ Gameplay tweaks  (339)
   - VFE:C Addon - Double Tents [FORKED RELISTED]
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3667753684
   - Visandars Rocks and Stones
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3009790001
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3009790001
   - Visored Headgear
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3070137089
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3070137089
   - Void Specialist
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3751240132
   - Wander Joiner Plus
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2177016016
   - We Are United
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3030804445
+  - Weathering
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850358035
   - What Did I Just Add
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3810687197
   - Who shot my leg off?
@@ -3182,8 +3186,6 @@ Gameplay tweaks  (339)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3776658466
   - Work Box Highlight
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3654677201
-  - Work History
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3727287885
   - Workshop item 3712465624
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3712465624
   - Workshop item 3778487830

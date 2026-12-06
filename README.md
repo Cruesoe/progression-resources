@@ -8,31 +8,62 @@ Unofficial tools for Progression, ProgressionLESS, and Genesis: offline research
 
 [Site patch notes](CHANGELOG.md)
 
-**Steam snapshot date: 29 November 2026**
+**Steam snapshot date: 6 December 2026**
 
-**Known packageIds: 1548 of 1554**
+**Known packageIds: 1532 of 1555**
 
-**Unique mods: 1554** — Core 900 · Content 449 · Cosmetics 205 (3 collection pages omitted from the item list)
+**Unique mods: 1555** — Core 730 · Content 476 · Cosmetics 349 (3 collection pages omitted from the item list)
 
 This is an unofficial helper, not an official Progression site. Categories are inferred from titles and which collection an item sits in.
 
 ## This snapshot vs previous catalog
 
-### Added (3)
-- Scattered Stones - Adaptive Storage Fix — 3845579824
-- Mechanoid Hive Style — 3844916996
-- Big and Small Furniture - Giant Bed Styles — 3845869507
+### Added (17)
+- [LFS] UI Rethemed - Colonist Portrait — 3847790828
+- Stash Search — 3843116764
+- [TW1.7]工业风格 Industrialism Style — 3676411167
+- [CF] VRE - Fungoid Better Head Parts — 3847678223
+- [LFS] UI Rethemed - Info Card — 3843294270
+- Actually Vanilla Music Expansion 2 — 3850654299
+- [LFS] UI Rethemed - Inspector Tabs — 3825029855
+- [LFS] UI Rethemed - Schedule — 3844746798
+- Weathering — 3850358035
+- [LFS] UI Rethemed - Loading Screen — 3850563963
+- UI Rethemed Notifications - Music Manager Integration — 3844912151
+- Morton's Styles Frigid — 3847022757
+- Hatshots — 3848833161
+- Warehouse Storage — 3519963835
+- Cute Chicks and Hatchlings — 3849284863
+- Titan Vehicles (Continued) — 3837999796
+- Show Me Gif — 3847973873
 
-### Removed (0)
-- None
+### Removed (16)
+- [LTO] Colony Groups — 2345493945
+- Alternate Research Projects — 3332424173
+- BetterInfoCard — 2890920739
+- BetterInspectCard — 3538143191
+- Bio Tab+ — 3781978940
+- Chronos Pointer - Schedule Menu Enhancement — 3408065390
+- Colonist Bar Dividers — 3749216803
+- Colored Categories — 3323569935
+- Modern Social Tab — 3740700588
+- Nice Inventory Tab — 3609897594
+- Sleek Work Schedule Tab — 3742689571
+- Useful Marks in Colony Groups — 3720856279
+- Medieval Overhaul ReGrowth 2 Patch [DEPRECATED] — 3648522175
+- Oxygen Detector — 3587621326
+- True RPG Inventory — 3744201621
+- Work History — 3727287885
 
-### Renamed (3)
-- Path Avoid (1.6 Rebuild) → Path Avoid (1.6/1.7) — 3779284077
-- Perishable (and More) → Perishable — 2294597530
-- VRE: Android Auto Swap Reactor → [CF] VRE: Android Auto Swap Reactor — 3363722315
+### Renamed (4)
+- Don‘t Swim in Marsh → Dont Swim in Marsh — 3648932221
+- Mid-Save-Saver Continued → Mid-saver Saver — 3261311100
+- [CNEIO] More Reasonable Mortars → More Reasonable Mortars — 3586669021
+- Sensible Factions (Faction distributor) → Sensible Factions — 3531306011
 
-### Newly unavailable (0)
-- None
+### Newly unavailable (2)
+- Colony Epitaph — 3788718474
+- TakeCover — 3749200746
 
 ## Open the site
 
