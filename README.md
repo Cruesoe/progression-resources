@@ -8,62 +8,56 @@ Unofficial tools for Progression, ProgressionLESS, and Genesis: offline research
 
 [Site patch notes](CHANGELOG.md)
 
-**Steam snapshot date: 6 December 2026**
+**Steam snapshot date: 13 December 2026**
 
-**Known packageIds: 1532 of 1555**
+**Known packageIds: 1525 of 1569**
 
-**Unique mods: 1555** — Core 730 · Content 476 · Cosmetics 349 (3 collection pages omitted from the item list)
+**Unique mods: 1569** — Core 731 · Content 484 · Cosmetics 354 (3 collection pages omitted from the item list)
 
 This is an unofficial helper, not an official Progression site. Categories are inferred from titles and which collection an item sits in.
 
 ## This snapshot vs previous catalog
 
-### Added (17)
-- [LFS] UI Rethemed - Colonist Portrait — 3847790828
-- Stash Search — 3843116764
-- [TW1.7]工业风格 Industrialism Style — 3676411167
-- [CF] VRE - Fungoid Better Head Parts — 3847678223
-- [LFS] UI Rethemed - Info Card — 3843294270
-- Actually Vanilla Music Expansion 2 — 3850654299
-- [LFS] UI Rethemed - Inspector Tabs — 3825029855
-- [LFS] UI Rethemed - Schedule — 3844746798
-- Weathering — 3850358035
-- [LFS] UI Rethemed - Loading Screen — 3850563963
-- UI Rethemed Notifications - Music Manager Integration — 3844912151
-- Morton's Styles Frigid — 3847022757
-- Hatshots — 3848833161
-- Warehouse Storage — 3519963835
-- Cute Chicks and Hatchlings — 3849284863
-- Titan Vehicles (Continued) — 3837999796
-- Show Me Gif — 3847973873
+### Added (21)
+- Z Search Menu Interaction — 3853282348
+- Techwear — 3806038418
+- Cornerstone Points in Scenario Editor — 3855264675
+- Lean-To — 3853053398
+- Vanilla Ranching Expanded - More Livestock Feratypes — 3850946049
+- Vanilla Ranching Expanded — 3850550231
+- Hozen Xenotype — 3822149552
+- Vanilla Ranching Expanded - Corgis Herd — 3845093290
+- [LFS] UI Rethemed - Plants — 3854696459
+- Holsters - Hide When Washing (Dubs Bad Hygiene Patch) — 3852894179
+- Small Authoritarian Shelf — 3852896023
+- VFE Classical - Senator Portrait Fix — 3854071532
+- Cybranian - Curse of Midas — 3541207216
+- Pause other settlements simulation [Continued] — 3834741337
+- Cybranian - Ideology Biomes — 3852869737
+- Reminiscent Style Pack — 3818904844
+- [LFS] UI Rethemed - Saves — 3853842975
+- Cybranian - Anomaly Janus Mask — 3852312543
+- Maker Record — 3850181130
+- [LFS] UI Rethemed - Assign — 3852278467
+- Hozen Facial Animation — 3822248591
 
-### Removed (16)
-- [LTO] Colony Groups — 2345493945
-- Alternate Research Projects — 3332424173
-- BetterInfoCard — 2890920739
-- BetterInspectCard — 3538143191
-- Bio Tab+ — 3781978940
-- Chronos Pointer - Schedule Menu Enhancement — 3408065390
-- Colonist Bar Dividers — 3749216803
-- Colored Categories — 3323569935
-- Modern Social Tab — 3740700588
-- Nice Inventory Tab — 3609897594
-- Sleek Work Schedule Tab — 3742689571
-- Useful Marks in Colony Groups — 3720856279
-- Medieval Overhaul ReGrowth 2 Patch [DEPRECATED] — 3648522175
-- Oxygen Detector — 3587621326
-- True RPG Inventory — 3744201621
-- Work History — 3727287885
+### Removed (7)
+- No Modlist on Loading — 3618480405
+- RimSaves — 1713367505
+- Nice Plants Menu — 3685058533
+- Apparel Policy Builder — 3761873351
+- Vanilla Factions Expanded - Classical - No Auto Research — 3757952859
+- Pause other settlements simulation — 3526657761
+- BorderCollies — 2261957667
 
 ### Renamed (4)
-- Don‘t Swim in Marsh → Dont Swim in Marsh — 3648932221
-- Mid-Save-Saver Continued → Mid-saver Saver — 3261311100
-- [CNEIO] More Reasonable Mortars → More Reasonable Mortars — 3586669021
-- Sensible Factions (Faction distributor) → Sensible Factions — 3531306011
+- Roo's Minotaur Xenotype Expanded (1.6) → Roo's Minotaur Xenotype Expanded (Continued) — 3550835154
+- Against All Odds [v2.0] [1.6] → Against All Odds [1.7] — 3552336221
+- 更好的开发者模式/BetterDevMode → [ZL]BetterDevMode — 3744475229
+- [TW1.7]工业风格 Industrialism Style → [1.7]Industrialism Style — 3676411167
 
-### Newly unavailable (2)
-- Colony Epitaph — 3788718474
-- TakeCover — 3749200746
+### Newly unavailable (0)
+- None
 
 ## Open the site
 

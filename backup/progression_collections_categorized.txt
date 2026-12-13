@@ -1,5 +1,5 @@
 The Progression — categorized catalog
-Steam snapshot: 6 December 2026
+Steam snapshot: 13 December 2026
 
 ========================================================================
 Frameworks & libraries  (31)
@@ -68,7 +68,7 @@ Frameworks & libraries  (31)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2574315206
 
 ========================================================================
-Performance & tools  (30)
+Performance & tools  (28)
 ========================================================================
   - [1.5-1.6] Custom Xenotype Exporter Tool
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3254345251
@@ -76,6 +76,8 @@ Performance & tools  (30)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3599419929
   - [LFS] UI Rethemed - Loading Screen
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850563963
+  - [ZL]BetterDevMode
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3744475229
   - Architect Menu Optimizer
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3697920753
   - Copy Mod-ID to Clipboard
@@ -102,8 +104,6 @@ Performance & tools  (30)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3828892965
   - No Log On Startup
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3769605642
-  - No Modlist on Loading
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3618480405
   - No Version Warning
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2599504692
   - Performance - Slower Pawn Tick Rate
@@ -112,8 +112,6 @@ Performance & tools  (30)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3676343434
   - Performance Optimizer
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2664723367
-  - RimSaves
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1713367505
   - RimWorld Loading Optimizer (RLO)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3817423183
   - Smart Speed
@@ -128,11 +126,9 @@ Performance & tools  (30)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3795310579
   - Worldbuilder
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833
-  - 更好的开发者模式/BetterDevMode
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3744475229
 
 ========================================================================
-UI & information  (112)
+UI & information  (115)
 ========================================================================
   - [DR] Build Outline（占地描边）
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3796610291
@@ -140,6 +136,8 @@ UI & information  (112)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3831602102
   - [LFS] UI Rethemed - Architect
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3830054994
+  - [LFS] UI Rethemed - Assign
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852278467
   - [LFS] UI Rethemed - Colonist Card
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3828206639
   - [LFS] UI Rethemed - Colonist Portrait
@@ -160,10 +158,14 @@ UI & information  (112)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3826865706
   - [LFS] UI Rethemed - Notifications
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3827650605
+  - [LFS] UI Rethemed - Plants
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3854696459
   - [LFS] UI Rethemed - Quests
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3829391880
   - [LFS] UI Rethemed - Relationships
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3840876824
+  - [LFS] UI Rethemed - Saves
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3853842975
   - [LFS] UI Rethemed - Schedule
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3844746798
   - [LFS] UI Rethemed - Wildlife
@@ -256,8 +258,6 @@ UI & information  (112)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311
   - Nice Health Tab
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902
-  - Nice Plants Menu
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3685058533
   - No Hemogen Farm Medical Alert
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2887053053
   - No Version In Pause Menu
@@ -358,6 +358,8 @@ UI & information  (112)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3203277064
   - Who's Next? (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3006402305
+  - Z Search Menu Interaction
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3853282348
 
 ========================================================================
 Quality of life  (51)
@@ -618,7 +620,7 @@ Textures & retextures  (74)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3809376831
 
 ========================================================================
-Hair, bodies & animations  (77)
+Hair, bodies & animations  (78)
 ========================================================================
   - [ADOPTED] Stubbly Facial Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3821528132
@@ -684,6 +686,8 @@ Hair, bodies & animations  (77)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3092175321
   - Hat Hair Control
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3760821540
+  - Hozen Facial Animation
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3822248591
   - Korg facial animations
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3794287961
   - Liya's Boy Hair
@@ -778,14 +782,14 @@ Hair, bodies & animations  (77)
 ========================================================================
 Apparel, styles & cosmetics  (90)
 ========================================================================
+  - [1.7]Industrialism Style
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3676411167
   - [LM] Cowboy Hats Bloatended
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3688414599
   - [LYN] HD Corporate and Hedonist Apparel
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3333314985
   - [Og] Immersive Filter
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3735827910
-  - [TW1.7]工业风格 Industrialism Style
-    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3676411167
   - [XND] Visible Pants
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2264108215
   - Amnabi's Flags (Continued)
@@ -794,8 +798,6 @@ Apparel, styles & cosmetics  (90)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3382499324
   - Apparel Painter
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3792795811
-  - Apparel Policy Builder
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3761873351
   - Astronomy Style Pack
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3522312454
   - ATH's Retexture Female Apparel
@@ -892,6 +894,8 @@ Apparel, styles & cosmetics  (90)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3772689105
   - Racing Stripes
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3725622983
+  - Reminiscent Style Pack
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3818904844
   - Restrict Undrawn Apparel
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3629753146
   - Retextured Apparel 1.5 (Apparel Textures only)
@@ -1082,7 +1086,7 @@ Audio & music  (11)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3630774109
 
 ========================================================================
-Patches & compatibility  (25)
+Patches & compatibility  (27)
 ========================================================================
   - 1trickPwnyta's Anomaly Patch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3242000764
@@ -1102,6 +1106,8 @@ Patches & compatibility  (25)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721278193
   - FriendRivalPatch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3228780918
+  - Holsters - Hide When Washing (Dubs Bad Hygiene Patch)
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852894179
   - Hospitality + Ideology Patch
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3789536584
   - Integrated Implants - EPOE Modular Compatibility
@@ -1130,13 +1136,15 @@ Patches & compatibility  (25)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3424105991
   - Vanilla Trading Expanded - Item Picker Fix
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3803663970
+  - VFE Classical - Senator Portrait Fix
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3854071532
   - Visual XML Patches
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3570531169
   - VOE - Progression Mining Patch
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3634124647
 
 ========================================================================
-Vanilla Expanded  (143)
+Vanilla Expanded  (142)
 ========================================================================
   - [1001] Unofficial Vanilla Outposts Expanded Expanded: Trading (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2889112010
@@ -1198,8 +1206,6 @@ Vanilla Expanded  (143)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3313700572
   - Vanilla Factions Expanded - Classical
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474
-  - Vanilla Factions Expanded - Classical - No Auto Research
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3757952859
   - Vanilla Factions Expanded - Deserters
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3025493377
   - Vanilla Factions Expanded - Empire
@@ -1570,7 +1576,7 @@ Content & overhauls  (53)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2545774148
 
 ========================================================================
-Animals  (47)
+Animals  (48)
 ========================================================================
   - [AP] Hunting Meme 1.6 (Temp)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535691822
@@ -1662,6 +1668,8 @@ Animals  (47)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3221646589
   - UNAGI Animal MOD ビッグポメ
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3289658674
+  - Vanilla Ranching Expanded - More Livestock Feratypes
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850946049
   - Workshop item 3775906812
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3775906812
   - zone dryads
@@ -1705,7 +1713,7 @@ Combat, weapons & raids  (44)
   - Gunplay
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2034896549
   - Holsters
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2610120706
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2610120706
   - Hussar Weapon Aptitude Remake
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3151089982
   - Impact Weaponry - Reloaded
@@ -1978,7 +1986,7 @@ Medical, needs & hygiene  (34)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309016770
 
 ========================================================================
-Genes, xenotypes & races  (68)
+Genes, xenotypes & races  (69)
 ========================================================================
   - [CF] VRE - Sanguophage Better Parts
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
@@ -2056,6 +2064,8 @@ Genes, xenotypes & races  (68)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3541961078
   - Highborn Xenotype
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3380776687
+  - Hozen Xenotype
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3822149552
   - Hussar Cloning Platform
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3663529617
   - Inject Genes
@@ -2092,7 +2102,7 @@ Genes, xenotypes & races  (68)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3547220635
   - Roo's Minotaur Xenotype (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3548423129
-  - Roo's Minotaur Xenotype Expanded (1.6)
+  - Roo's Minotaur Xenotype Expanded (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3550835154
   - Roo's Satyr and Faun Xenotypes Expanded (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3548973881
@@ -2118,7 +2128,7 @@ Genes, xenotypes & races  (68)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3710012135
 
 ========================================================================
-Ideology & social  (49)
+Ideology & social  (50)
 ========================================================================
   - [LC] Collector Ideology
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3535706184
@@ -2142,6 +2152,8 @@ Ideology & social  (49)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2977564653
   - Conservationist and Polluter - Mort's Ideologies: Memes and Precepts
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2936965087
+  - Cybranian - Ideology Biomes
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852869737
   - Cybranian - Ideology Virtues
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3459205505
   - Dark Psychic Rituals: The Following
@@ -2220,7 +2232,7 @@ Ideology & social  (49)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3108763487
 
 ========================================================================
-World, biomes, factions & travel  (57)
+World, biomes, factions & travel  (56)
 ========================================================================
   - [FSF] Better Pawn Lending Quest
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2551381293
@@ -2292,8 +2304,6 @@ World, biomes, factions & travel  (57)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3178111019
   - Orbital Station Start
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3773528576
-  - Pause other settlements simulation
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526657761
   - Quest Generation Tweaks
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3625994394
   - Questing Meme
@@ -2520,7 +2530,7 @@ Vehicles, gravships & mechs  (38)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835520732
 
 ========================================================================
-Gameplay tweaks  (340)
+Gameplay tweaks  (349)
 ========================================================================
   - [CF] VRE - Lycanthrope Better Parts
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
@@ -2542,7 +2552,7 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834396059
   - Additional Hero Backgrounds
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3692484664
-  - Against All Odds [v2.0] [1.6]
+  - Against All Odds [1.7]
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3552336221
   - All Ideoligions Are Fluid
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2872901762
@@ -2598,8 +2608,6 @@ Gameplay tweaks  (340)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3307031939
   - Birth Quality Lifespan Fix
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3654799710
-  - BorderCollies
-    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2261957667
   - Bulk Stonecutting - Keep Progress
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834465412
   - Bundle of Trinkets
@@ -2632,6 +2640,8 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578462306
   - Cooking Specialist
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3753995127
+  - Cornerstone Points in Scenario Editor
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3855264675
   - Corpse Cover
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3769703665
   - Corpse Description Fix
@@ -2650,8 +2660,12 @@ Gameplay tweaks  (340)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3849284863
   - Cuter Biotech Cat/Dog Ear Replacer
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2878864038
+  - Cybranian - Anomaly Janus Mask
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852312543
   - Cybranian - Anomaly Lich
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3721499873
+  - Cybranian - Curse of Midas
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3541207216
   - Death Acidifiest
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2835241835
   - Death-Sentence
@@ -2832,6 +2846,8 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3507014727
   - Leaf Skirt
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3423798414
+  - Lean-To
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3853053398
   - Legendary Boss
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538894636
   - LEVIATHANS: HIVE LORD
@@ -2848,6 +2864,8 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3212476920
   - Lovin' Is Messy (and fun)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3081507494
+  - Maker Record
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850181130
   - Meals On Wheels - Continued
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3538082807
   - Meat on a Stick
@@ -2936,6 +2954,8 @@ Gameplay tweaks  (340)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2902039321
   - Party Your F****** Ass Off (Continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3656819555
+  - Pause other settlements simulation [Continued]
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3834741337
   - Pawn Editor Forked
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3667931113
   - Pawn Name Variety (Continued)
@@ -3066,6 +3086,8 @@ Gameplay tweaks  (340)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2676828755
   - Skilled Slaughtering
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2873284405
+  - Small Authoritarian Shelf
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852896023
   - Smaller radius for Anima Trees, Shrines and Animus Stones
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2812513517
   - Smart Meditation
@@ -3106,6 +3128,8 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162
   - TDS Bug Fixes - Continued
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3529433984
+  - Techwear
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3806038418
   - Temperature Gauge (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2017464494
   - Text Tool
@@ -3160,6 +3184,10 @@ Gameplay tweaks  (340)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327
   - Useful Relics
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3532662581
+  - Vanilla Ranching Expanded
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231
+  - Vanilla Ranching Expanded - Corgis Herd
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3845093290
   - Various Space Ship Chunk (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2014616487
   - VFE:C Addon - Double Tents [FORKED RELISTED]
