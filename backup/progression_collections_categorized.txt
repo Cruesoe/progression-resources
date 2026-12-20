@@ -1,5 +1,5 @@
 The Progression — categorized catalog
-Steam snapshot: 13 December 2026
+Steam snapshot: 20 December 2026
 
 ========================================================================
 Frameworks & libraries  (31)
@@ -128,7 +128,7 @@ Performance & tools  (28)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3522102833
 
 ========================================================================
-UI & information  (115)
+UI & information  (110)
 ========================================================================
   - [DR] Build Outline（占地描边）
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3796610291
@@ -164,6 +164,8 @@ UI & information  (115)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3829391880
   - [LFS] UI Rethemed - Relationships
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3840876824
+  - [LFS] UI Rethemed - Research
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3856674104
   - [LFS] UI Rethemed - Saves
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3853842975
   - [LFS] UI Rethemed - Schedule
@@ -196,10 +198,6 @@ UI & information  (115)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1677616980
   - Bradson's Main Button Icons (Forked + Expanded)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3532359201
-  - Cherry Picker
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3521312241
-  - Cherry picker scroll bars
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3781285156
   - Chorded Keybinds
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3660259520
   - Cooler Orientation Alert
@@ -250,8 +248,6 @@ UI & information  (115)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3748548815
   - Modern Psycasts UI
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3745137736
-  - Mutator and Landmark Defs for Cherry Picker
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3773922864
   - Nice Bill Tab
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671
   - Nice Bill Tab - Expansion
@@ -286,12 +282,8 @@ UI & information  (115)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2568283376
   - Quick Accuracy Overlay
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3529158770
-  - Research Icons
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3688553480
   - Research Papers
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3492739424
-  - Research Tab Colors
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3108740804
   - Resize Filter Tab
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2914821423
   - Right-Click Gizmo Indicator
@@ -328,8 +320,6 @@ UI & information  (115)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3232415388
   - Skipdoor Menu
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3678214467
-  - Sleek Research Tab
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3752835712
   - Stash Search
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3843116764
   - Stuff on Tables Forked
@@ -620,7 +610,7 @@ Textures & retextures  (74)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3809376831
 
 ========================================================================
-Hair, bodies & animations  (78)
+Hair, bodies & animations  (79)
 ========================================================================
   - [ADOPTED] Stubbly Facial Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3821528132
@@ -712,6 +702,8 @@ Hair, bodies & animations  (78)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3785962373
   - No Blush - Vanilla Facial Animations
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3294973192
+  - Ogrok Facial Animation
+    [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3855214731
   - Prim's Hair
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3416781129
   - Pumpkin Hairstyles
@@ -1088,12 +1080,10 @@ Audio & music  (11)
 ========================================================================
 Patches & compatibility  (27)
 ========================================================================
-  - 1trickPwnyta's Anomaly Patch
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3242000764
-  - 1trickPwnyta's Odyssey Patch
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578444636
   - Alien Head Gene FA Patch
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3770971498
+  - Anomaly Patch Continued
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857082586
   - Belt Extractors - VFE Factory Patch
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3694555789
   - Compatibility On Hover
@@ -1114,6 +1104,8 @@ Patches & compatibility  (27)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3733014537
   - Medieval Overhaul Sleep Accelerator Patch
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3337654864
+  - Odyssey Patch Continued
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857082745
   - Opulent Gold - Patches
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3695208570
   - Panning For Gold Ore Patch
@@ -1676,7 +1668,7 @@ Animals  (48)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3543801460
 
 ========================================================================
-Combat, weapons & raids  (44)
+Combat, weapons & raids  (43)
 ========================================================================
   - [1.6] CAI 5000 - Advanced AI + Fog Of War (continued)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3673768803
@@ -1700,8 +1692,6 @@ Combat, weapons & raids  (44)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3611982780
   - Defensive Positions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=761219125
-  - Dire Raids (Continued)
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3259909708
   - Eltex Weaponry (Continued)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3532192464
   - Eventide Warcasket
@@ -1986,7 +1976,7 @@ Medical, needs & hygiene  (34)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3309016770
 
 ========================================================================
-Genes, xenotypes & races  (69)
+Genes, xenotypes & races  (70)
 ========================================================================
   - [CF] VRE - Sanguophage Better Parts
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3165181669
@@ -2118,6 +2108,8 @@ Genes, xenotypes & races  (69)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3031713201
   - Trumpet Voice Gene
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3616823452
+  - Van's Ogrok Xenotype
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852093405
   - Workshop item 3628433732
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3628433732
   - Xenotype Descriptions
@@ -2320,7 +2312,7 @@ World, biomes, factions & travel  (56)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3621784437
   - Scenario Backstory
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3637859256
-  - Sensible Factions
+  - Sensible Factions (Legacy)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3531306011
   - Settlement Descriptions
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2240524945
@@ -2530,7 +2522,7 @@ Vehicles, gravships & mechs  (38)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3835520732
 
 ========================================================================
-Gameplay tweaks  (349)
+Gameplay tweaks  (361)
 ========================================================================
   - [CF] VRE - Lycanthrope Better Parts
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3578135470
@@ -2620,6 +2612,8 @@ Gameplay tweaks  (349)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3727646270
   - Character Development
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3770112044
+  - Cherry Picker
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857514251
   - ChezhouLib
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3595247479
   - Chill the Fork Out
@@ -2694,6 +2688,8 @@ Gameplay tweaks  (349)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3658946017
   - Dress a Corpse
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3663042682
+  - Driveby
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857557025
   - Dynamic Fog Color
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3492647454
   - Dynamic Spacefarer Policy
@@ -2710,6 +2706,8 @@ Gameplay tweaks  (349)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3526444119
   - Enhanced Vat Learning
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3551263267
+  - Era Influenced Quest Rewards
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857740303
   - Erin's Great Pyrenean Mountain Dogs
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2761001056
   - Explosive Radius (Continued)
@@ -2774,6 +2772,10 @@ Gameplay tweaks  (349)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3430904230
   - HE-Ford B700 Bus '87
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3281446276
+  - HE-Ford Crown Victoria Police Interceptor '99
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3273137819
+  - HE-Ford F350 Ambulance '90
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3274067876
   - HEAVY Snow
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2912575354
   - Helixien Gas Brazier
@@ -2928,6 +2930,8 @@ Gameplay tweaks  (349)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528263608
   - No Time Change Sounds
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2572368517
+  - Non uno Pinata (don't drop items)
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=1778821244
   - Non-Lethal: Re-Examined
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3455926746
   - Not My Fault
@@ -2938,12 +2942,18 @@ Gameplay tweaks  (349)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3665657945
   - Nurgle Slug Herald
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3840648231
+  - Odyssey Additions
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3844977589
+  - One Meal Per Tile
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3856171598
   - Only If 'Tolerance' Below in Drug Policy
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3088210509
   - Oops all BUGPARTS 2
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=2896673577
   - Opulent Gold
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3138887051
+  - Orca Shuttle
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3528001139
   - Overlord Warcasket
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3841078351
   - Pacing Manager
@@ -3004,8 +3014,8 @@ Gameplay tweaks  (349)
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2776090582
   - Raise specialist limit
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2580915852
-  - Random Start
-    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3257028947
+  - Random Start (Fork)
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852523584
   - Realistic Darkness (Light)
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=1555355332
   - Realistic Rooms Rewritten
@@ -3066,6 +3076,8 @@ Gameplay tweaks  (349)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3634353108
   - Security: Re-Examined
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3453919173
+  - Seeba's Vaults Expanded
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3857525458
   - SelectPawnByBed
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3249707052
   - Sensible Bed Ownership
@@ -3108,6 +3120,8 @@ Gameplay tweaks  (349)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=2765538832
   - StarFix - Continued
     [3/3 Cosmetics]  https://steamcommunity.com/sharedfiles/filedetails/?id=3798550797
+  - Startup Mod Manager
+    [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3856951698
   - Stoneborn - Delights
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3106413957
   - Stranger In Black Techlevel
@@ -3200,6 +3214,8 @@ Gameplay tweaks  (349)
     [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3751240132
   - Wander Joiner Plus
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=2177016016
+  - Warcasket Rework
+    [2/3 Content]  https://steamcommunity.com/sharedfiles/filedetails/?id=3852011963
   - We Are United
     [1/3 Core]  https://steamcommunity.com/sharedfiles/filedetails/?id=3030804445
   - Weathering

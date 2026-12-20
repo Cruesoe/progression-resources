@@ -8,53 +8,50 @@ Unofficial tools for Progression, ProgressionLESS, and Genesis: offline research
 
 [Site patch notes](CHANGELOG.md)
 
-**Steam snapshot date: 13 December 2026**
+**Steam snapshot date: 20 December 2026**
 
-**Known packageIds: 1525 of 1569**
+**Known packageIds: 1515 of 1577**
 
-**Unique mods: 1569** — Core 731 · Content 484 · Cosmetics 354 (3 collection pages omitted from the item list)
+**Unique mods: 1577** — Core 731 · Content 491 · Cosmetics 355 (3 collection pages omitted from the item list)
 
 This is an unofficial helper, not an official Progression site. Categories are inferred from titles and which collection an item sits in.
 
 ## This snapshot vs previous catalog
 
-### Added (21)
-- Z Search Menu Interaction — 3853282348
-- Techwear — 3806038418
-- Cornerstone Points in Scenario Editor — 3855264675
-- Lean-To — 3853053398
-- Vanilla Ranching Expanded - More Livestock Feratypes — 3850946049
-- Vanilla Ranching Expanded — 3850550231
-- Hozen Xenotype — 3822149552
-- Vanilla Ranching Expanded - Corgis Herd — 3845093290
-- [LFS] UI Rethemed - Plants — 3854696459
-- Holsters - Hide When Washing (Dubs Bad Hygiene Patch) — 3852894179
-- Small Authoritarian Shelf — 3852896023
-- VFE Classical - Senator Portrait Fix — 3854071532
-- Cybranian - Curse of Midas — 3541207216
-- Pause other settlements simulation [Continued] — 3834741337
-- Cybranian - Ideology Biomes — 3852869737
-- Reminiscent Style Pack — 3818904844
-- [LFS] UI Rethemed - Saves — 3853842975
-- Cybranian - Anomaly Janus Mask — 3852312543
-- Maker Record — 3850181130
-- [LFS] UI Rethemed - Assign — 3852278467
-- Hozen Facial Animation — 3822248591
+### Added (18)
+- Van's Ogrok Xenotype — 3852093405
+- HE-Ford Crown Victoria Police Interceptor '99 — 3273137819
+- One Meal Per Tile — 3856171598
+- Era Influenced Quest Rewards — 3857740303
+- HE-Ford F350 Ambulance '90 — 3274067876
+- Driveby — 3857557025
+- Random Start (Fork) — 3852523584
+- Startup Mod Manager — 3856951698
+- Orca Shuttle — 3528001139
+- Odyssey Patch Continued — 3857082745
+- Warcasket Rework — 3852011963
+- Non uno Pinata (don't drop items) — 1778821244
+- [LFS] UI Rethemed - Research — 3856674104
+- Anomaly Patch Continued — 3857082586
+- Ogrok Facial Animation — 3855214731
+- Odyssey Additions — 3844977589
+- Seeba's Vaults Expanded — 3857525458
+- Cherry Picker — 3857514251
 
-### Removed (7)
-- No Modlist on Loading — 3618480405
-- RimSaves — 1713367505
-- Nice Plants Menu — 3685058533
-- Apparel Policy Builder — 3761873351
-- Vanilla Factions Expanded - Classical - No Auto Research — 3757952859
-- Pause other settlements simulation — 3526657761
-- BorderCollies — 2261957667
+### Removed (10)
+- Cherry Picker — 3521312241
+- Cherry picker scroll bars — 3781285156
+- Mutator and Landmark Defs for Cherry Picker — 3773922864
+- Research Icons — 3688553480
+- Research Tab Colors — 3108740804
+- Sleek Research Tab — 3752835712
+- 1trickPwnyta's Anomaly Patch — 3242000764
+- 1trickPwnyta's Odyssey Patch — 3578444636
+- Dire Raids (Continued) — 3259909708
+- Random Start — 3257028947
 
-### Renamed (4)
-- Roo's Minotaur Xenotype Expanded (1.6) → Roo's Minotaur Xenotype Expanded (Continued) — 3550835154
-- Against All Odds [v2.0] [1.6] → Against All Odds [1.7] — 3552336221
-- 更好的开发者模式/BetterDevMode → [ZL]BetterDevMode — 3744475229
-- [TW1.7]工业风格 Industrialism Style → [1.7]Industrialism Style — 3676411167
+### Renamed (1)
+- Sensible Factions → Sensible Factions (Legacy) — 3531306011
 
 ### Newly unavailable (0)
 - None
